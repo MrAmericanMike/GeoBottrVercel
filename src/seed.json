@@ -1,0 +1,4682 @@
+[
+    {
+        "city": "Dubai",
+        "lat": 25.07725,
+        "lng": 55.30927,
+        "img": "JOBUMIDODIRUMOLU.jpg"
+    },
+    {
+        "city": "Sharjah",
+        "lat": 25.33737,
+        "lng": 55.41206,
+        "img": "KIQONOMONAXUKOKI.jpg"
+    },
+    {
+        "city": "Abu Dhabi",
+        "lat": 24.45118,
+        "lng": 54.39696,
+        "img": "RUXOTEHOXAVEQOXI.jpg"
+    },
+    {
+        "city": "Kabul",
+        "lat": 34.52813,
+        "lng": 69.17233,
+        "img": "BITIRUNICECICECE.jpg"
+    },
+    {
+        "city": "Yerevan",
+        "lat": 40.18111,
+        "lng": 44.51361,
+        "img": "JOGEWIBEPENIBIBA.jpg"
+    },
+    {
+        "city": "Luanda",
+        "lat": -8.83682,
+        "lng": 13.23432,
+        "img": "YEMERUGOBOWECAFI.jpg"
+    },
+    {
+        "city": "Mar del Plata",
+        "lat": -38.00042,
+        "lng": -57.5562,
+        "img": "KIXITINORAVUPUSO.jpg"
+    },
+    {
+        "city": "La Plata",
+        "lat": -34.92145,
+        "lng": -57.95453,
+        "img": "XAMUPORUBATAGEPA.jpg"
+    },
+    {
+        "city": "Buenos Aires",
+        "lat": -34.61315,
+        "lng": -58.37723,
+        "img": "GIPEYOHOMAWUXETI.jpg"
+    },
+    {
+        "city": "San Miguel de Tucuman",
+        "lat": -26.82414,
+        "lng": -65.2226,
+        "img": "LAMUDUBEVIXEZONO.jpg"
+    },
+    {
+        "city": "Salta",
+        "lat": -24.7859,
+        "lng": -65.41166,
+        "img": "FUSUJETELACOFEHU.jpg"
+    },
+    {
+        "city": "Rosario",
+        "lat": -32.94682,
+        "lng": -60.63932,
+        "img": "HIZEGUVAYIVAZOGE.jpg"
+    },
+    {
+        "city": "Mendoza",
+        "lat": -32.89084,
+        "lng": -68.82717,
+        "img": "HEXUXACUVANIXIFO.jpg"
+    },
+    {
+        "city": "Cordoba",
+        "lat": -31.4135,
+        "lng": -64.18105,
+        "img": "NOMAQOTAVUTUYOVO.jpg"
+    },
+    {
+        "city": "Vienna",
+        "lat": 48.20849,
+        "lng": 16.37208,
+        "img": "SEMUHIGEYENOHUHI.jpg"
+    },
+    {
+        "city": "Perth",
+        "lat": -31.95224,
+        "lng": 115.8614,
+        "img": "TUYEZEFUGAYODOGE.jpg"
+    },
+    {
+        "city": "Adelaide",
+        "lat": -34.92866,
+        "lng": 138.59863,
+        "img": "TALECUDEKIZALAKI.jpg"
+    },
+    {
+        "city": "Sydney",
+        "lat": -33.86785,
+        "lng": 151.20732,
+        "img": "BEGUMETODAYUWUNO.jpg"
+    },
+    {
+        "city": "Melbourne",
+        "lat": -37.814,
+        "lng": 144.96332,
+        "img": "RISAPUTUTOPIZEXE.jpg"
+    },
+    {
+        "city": "Gold Coast",
+        "lat": -28.00029,
+        "lng": 153.43088,
+        "img": "GUXOQUNISECUZUGA.jpg"
+    },
+    {
+        "city": "Brisbane",
+        "lat": -27.46794,
+        "lng": 153.02809,
+        "img": "PAJAWULADOYODEJE.jpg"
+    },
+    {
+        "city": "Baku",
+        "lat": 40.37767,
+        "lng": 49.89201,
+        "img": "SATOCEVIRIYOVOWU.jpg"
+    },
+    {
+        "city": "Sarajevo",
+        "lat": 43.84864,
+        "lng": 18.35644,
+        "img": "NUXUPEZUGIWASAZO.jpg"
+    },
+    {
+        "city": "Rajshahi",
+        "lat": 24.374,
+        "lng": 88.60114,
+        "img": "ZEHAXOTOKUXAKICI.jpg"
+    },
+    {
+        "city": "Dhaka",
+        "lat": 23.7104,
+        "lng": 90.40744,
+        "img": "HESEJAQUZETAROXU.jpg"
+    },
+    {
+        "city": "Chittagong",
+        "lat": 22.3384,
+        "lng": 91.83168,
+        "img": "LOCALORUTITIQEDE.jpg"
+    },
+    {
+        "city": "Khulna",
+        "lat": 22.80979,
+        "lng": 89.56439,
+        "img": "TEGUQOJOXUCIFIFE.jpg"
+    },
+    {
+        "city": "Brussels",
+        "lat": 50.85045,
+        "lng": 4.34878,
+        "img": "ZAWEMOLOPAQEHUGO.jpg"
+    },
+    {
+        "city": "Ouagadougou",
+        "lat": 12.36566,
+        "lng": -1.53388,
+        "img": "MOPEREYIHOSEXIXA.jpg"
+    },
+    {
+        "city": "Sofia",
+        "lat": 42.69751,
+        "lng": 23.32415,
+        "img": "SOLADUDUYUNAMERE.jpg"
+    },
+    {
+        "city": "Cotonou",
+        "lat": 6.36536,
+        "lng": 2.41833,
+        "img": "BASAMECOLOWUZIKI.jpg"
+    },
+    {
+        "city": "Santa Cruz de la Sierra",
+        "lat": -17.78629,
+        "lng": -63.18117,
+        "img": "SECUVUQEZERIGOSE.jpg"
+    },
+    {
+        "city": "La Paz",
+        "lat": -16.5,
+        "lng": -68.15,
+        "img": "DODUNOGAPIBUDEJE.jpg"
+    },
+    {
+        "city": "Cochabamba",
+        "lat": -17.3895,
+        "lng": -66.1568,
+        "img": "NOVIGIBAXISAPIWU.jpg"
+    },
+    {
+        "city": "Teresina",
+        "lat": -5.08917,
+        "lng": -42.80194,
+        "img": "POPOZOKOTOYOLOPA.jpg"
+    },
+    {
+        "city": "Sao Luis",
+        "lat": -2.52972,
+        "lng": -44.30278,
+        "img": "JOLOSOLABIBALAXE.jpg"
+    },
+    {
+        "city": "Recife",
+        "lat": -8.05389,
+        "lng": -34.88111,
+        "img": "GOVEYITOZIQAQEXA.jpg"
+    },
+    {
+        "city": "Natal",
+        "lat": -5.795,
+        "lng": -35.20944,
+        "img": "LUNAPATUHUBEGELE.jpg"
+    },
+    {
+        "city": "Maceio",
+        "lat": -9.66583,
+        "lng": -35.73528,
+        "img": "QEDOWIBARUWUDARI.jpg"
+    },
+    {
+        "city": "Joao Pessoa",
+        "lat": -7.115,
+        "lng": -34.86306,
+        "img": "JAVUGUNAZIPEKIYU.jpg"
+    },
+    {
+        "city": "Jaboatao",
+        "lat": -8.18028,
+        "lng": -35.00139,
+        "img": "XENOZEYEZULOMUFI.jpg"
+    },
+    {
+        "city": "Fortaleza",
+        "lat": -3.71722,
+        "lng": -38.54306,
+        "img": "VUWAMATIXITIWUCA.jpg"
+    },
+    {
+        "city": "Belem",
+        "lat": -1.45583,
+        "lng": -48.50444,
+        "img": "FOMISOWEFUWOFUKA.jpg"
+    },
+    {
+        "city": "Uberlandia",
+        "lat": -18.91861,
+        "lng": -48.27722,
+        "img": "VUCUVOXIZOKIYIKU.jpg"
+    },
+    {
+        "city": "Sorocaba",
+        "lat": -23.50167,
+        "lng": -47.45806,
+        "img": "NAFUGEQARUWECOGO.jpg"
+    },
+    {
+        "city": "Sao Paulo",
+        "lat": -23.5475,
+        "lng": -46.63611,
+        "img": "QESEYAPATONUTETA.jpg"
+    },
+    {
+        "city": "Sao Jose dos Campos",
+        "lat": -23.17944,
+        "lng": -45.88694,
+        "img": "KAZUCOSISURAMEPA.jpg"
+    },
+    {
+        "city": "Sao Bernardo do Campo",
+        "lat": -23.69389,
+        "lng": -46.565,
+        "img": "PODICISOFEFEREGU.jpg"
+    },
+    {
+        "city": "Santo Andre",
+        "lat": -23.66389,
+        "lng": -46.53833,
+        "img": "VOGIZOCAVADIQAXE.jpg"
+    },
+    {
+        "city": "Salvador",
+        "lat": -12.97111,
+        "lng": -38.51083,
+        "img": "BUBAHOBOVEWUTIJA.jpg"
+    },
+    {
+        "city": "Rio de Janeiro",
+        "lat": -22.90642,
+        "lng": -43.18223,
+        "img": "GEVANIHIDOPOMALA.jpg"
+    },
+    {
+        "city": "Ribeirao Preto",
+        "lat": -21.1775,
+        "lng": -47.81028,
+        "img": "TODUCOKAPAZAVIYE.jpg"
+    },
+    {
+        "city": "Porto Alegre",
+        "lat": -30.03283,
+        "lng": -51.23019,
+        "img": "VIMANIPIWANECIME.jpg"
+    },
+    {
+        "city": "Osasco",
+        "lat": -23.5325,
+        "lng": -46.79167,
+        "img": "MAVEJECONILOSUGE.jpg"
+    },
+    {
+        "city": "Nova Iguacu",
+        "lat": -22.75917,
+        "lng": -43.45111,
+        "img": "VOSUZUZEDADEZEYU.jpg"
+    },
+    {
+        "city": "Guarulhos",
+        "lat": -23.46278,
+        "lng": -46.53333,
+        "img": "BAFODINATAWUDEFA.jpg"
+    },
+    {
+        "city": "Goiania",
+        "lat": -16.67861,
+        "lng": -49.25389,
+        "img": "RUQUXACAQOWUZALA.jpg"
+    },
+    {
+        "city": "Duque de Caxias",
+        "lat": -22.78556,
+        "lng": -43.31167,
+        "img": "RAVIPETOLAKONUKA.jpg"
+    },
+    {
+        "city": "Curitiba",
+        "lat": -25.42778,
+        "lng": -49.27306,
+        "img": "MIXIFAQUSUPUTUWI.jpg"
+    },
+    {
+        "city": "Cuiaba",
+        "lat": -15.59611,
+        "lng": -56.09667,
+        "img": "HENAXEMUPAWAROQA.jpg"
+    },
+    {
+        "city": "Contagem",
+        "lat": -19.93167,
+        "lng": -44.05361,
+        "img": "GIQECECATAMUZULU.jpg"
+    },
+    {
+        "city": "Campo Grande",
+        "lat": -20.44278,
+        "lng": -54.64639,
+        "img": "ZIHOQIJALELOXODE.jpg"
+    },
+    {
+        "city": "Campinas",
+        "lat": -22.90556,
+        "lng": -47.06083,
+        "img": "PARUTAZUBECOQOXI.jpg"
+    },
+    {
+        "city": "Brasilia",
+        "lat": -15.77972,
+        "lng": -47.92972,
+        "img": "CAZIRIQICUCOPIZE.jpg"
+    },
+    {
+        "city": "Belo Horizonte",
+        "lat": -19.92083,
+        "lng": -43.93778,
+        "img": "COVIHAYUZEFODIWI.jpg"
+    },
+    {
+        "city": "Manaus",
+        "lat": -3.10194,
+        "lng": -60.025,
+        "img": "FIVEGUSUNIYIVISO.jpg"
+    },
+    {
+        "city": "Aparecida de Goiania",
+        "lat": -16.82333,
+        "lng": -49.24389,
+        "img": "VEHEVEVITOPUXAYU.jpg"
+    },
+    {
+        "city": "Jaboatao dos Guararapes",
+        "lat": -8.11278,
+        "lng": -35.01472,
+        "img": "FENOZUCOGEQOMODE.jpg"
+    },
+    {
+        "city": "Minsk",
+        "lat": 53.9,
+        "lng": 27.56667,
+        "img": "ZAWIRIQOGAWUYAWO.jpg"
+    },
+    {
+        "city": "Calgary",
+        "lat": 51.05011,
+        "lng": -114.08529,
+        "img": "CEVIDUSICOHIRALU.jpg"
+    },
+    {
+        "city": "Edmonton",
+        "lat": 53.55014,
+        "lng": -113.46871,
+        "img": "CEBOSITECUTIWUJO.jpg"
+    },
+    {
+        "city": "Hamilton",
+        "lat": 43.25011,
+        "lng": -79.84963,
+        "img": "NUDUTOVANUQAZESO.jpg"
+    },
+    {
+        "city": "Mississauga",
+        "lat": 43.5789,
+        "lng": -79.6583,
+        "img": "POWAZIPEVEGUPUXU.jpg"
+    },
+    {
+        "city": "Montreal",
+        "lat": 45.50884,
+        "lng": -73.58781,
+        "img": "JETOSENOVIPICONE.jpg"
+    },
+    {
+        "city": "Ottawa",
+        "lat": 45.41117,
+        "lng": -75.69812,
+        "img": "BIQISUMUMUNEMAPU.jpg"
+    },
+    {
+        "city": "Toronto",
+        "lat": 43.70011,
+        "lng": -79.4163,
+        "img": "VOWEDICEMUHEHICU.jpg"
+    },
+    {
+        "city": "Vancouver",
+        "lat": 49.24966,
+        "lng": -123.11934,
+        "img": "JUFEWOMOKUBICUPE.jpg"
+    },
+    {
+        "city": "Winnipeg",
+        "lat": 49.8844,
+        "lng": -97.14704,
+        "img": "SIBIRESOKOBUNOVU.jpg"
+    },
+    {
+        "city": "Quebec",
+        "lat": 46.81228,
+        "lng": -71.21454,
+        "img": "LOZEQEJARIGEMAMO.jpg"
+    },
+    {
+        "city": "Mbuji-Mayi",
+        "lat": -6.13603,
+        "lng": 23.58979,
+        "img": "LOXELOWEBOZUXUHI.jpg"
+    },
+    {
+        "city": "Kisangani",
+        "lat": 0.51528,
+        "lng": 25.19099,
+        "img": "LUDUPEZUFOJOJIVO.jpg"
+    },
+    {
+        "city": "Lubumbashi",
+        "lat": -11.66089,
+        "lng": 27.47938,
+        "img": "TAHIZATILIQOWIBA.jpg"
+    },
+    {
+        "city": "Kinshasa",
+        "lat": -4.32758,
+        "lng": 15.31357,
+        "img": "BUJAZECASIVOWUCI.jpg"
+    },
+    {
+        "city": "Bangui",
+        "lat": 4.36122,
+        "lng": 18.55496,
+        "img": "RANIJESEMIGOYUHU.jpg"
+    },
+    {
+        "city": "Pointe-Noire",
+        "lat": -4.77609,
+        "lng": 11.86352,
+        "img": "RIXOTODIVOBUVABI.jpg"
+    },
+    {
+        "city": "Brazzaville",
+        "lat": -4.26613,
+        "lng": 15.28318,
+        "img": "GOXEGIPUWELEPOXO.jpg"
+    },
+    {
+        "city": "Bouake",
+        "lat": 7.69385,
+        "lng": -5.03031,
+        "img": "JECEVUBICUYUDOKE.jpg"
+    },
+    {
+        "city": "Abidjan",
+        "lat": 5.35444,
+        "lng": -4.00167,
+        "img": "KEDOYOVAVUCAPORU.jpg"
+    },
+    {
+        "city": "Santiago",
+        "lat": -33.45694,
+        "lng": -70.64827,
+        "img": "TUGAMUGELOZUTAXI.jpg"
+    },
+    {
+        "city": "Puente Alto",
+        "lat": -33.61169,
+        "lng": -70.57577,
+        "img": "HOJAWUTOZARIQUZO.jpg"
+    },
+    {
+        "city": "Yaounde",
+        "lat": 3.86667,
+        "lng": 11.51667,
+        "img": "DUHEJOCAQUBOPUWU.jpg"
+    },
+    {
+        "city": "Douala",
+        "lat": 4.04827,
+        "lng": 9.70428,
+        "img": "KISOYIWICITUBUSE.jpg"
+    },
+    {
+        "city": "Urumqi",
+        "lat": 43.80096,
+        "lng": 87.60046,
+        "img": "FUWIQIKAKIFIZUSA.jpg"
+    },
+    {
+        "city": "Shihezi",
+        "lat": 44.3023,
+        "lng": 86.03694,
+        "img": "VOLUWARUSUDIBAXO.jpg"
+    },
+    {
+        "city": "Zigong",
+        "lat": 29.34162,
+        "lng": 104.77689,
+        "img": "MUJEHAZIKUCETOSO.jpg"
+    },
+    {
+        "city": "Zhuzhou",
+        "lat": 27.83333,
+        "lng": 113.15,
+        "img": "BOVUPEWANIKIVILE.jpg"
+    },
+    {
+        "city": "Zhumadian",
+        "lat": 32.97944,
+        "lng": 114.02944,
+        "img": "WEFUBEBUQENOPEFO.jpg"
+    },
+    {
+        "city": "Zhenjiang",
+        "lat": 32.21086,
+        "lng": 119.45508,
+        "img": "YAWERIGINOXOHASE.jpg"
+    },
+    {
+        "city": "Zhengzhou",
+        "lat": 34.75778,
+        "lng": 113.64861,
+        "img": "WESAJEWUHAPOZEHA.jpg"
+    },
+    {
+        "city": "Zhanjiang",
+        "lat": 21.28145,
+        "lng": 110.34271,
+        "img": "WARIQIJINEPOROVI.jpg"
+    },
+    {
+        "city": "Zhangzhou",
+        "lat": 24.51333,
+        "lng": 117.65556,
+        "img": "YAJOVOBIYIRIXUNU.jpg"
+    },
+    {
+        "city": "Zibo",
+        "lat": 36.79056,
+        "lng": 118.06333,
+        "img": "ZENEZIVUBEHACEDU.jpg"
+    },
+    {
+        "city": "Anyang",
+        "lat": 36.096,
+        "lng": 114.38278,
+        "img": "JEMOKEWIHUPOMAPO.jpg"
+    },
+    {
+        "city": "Zhabei",
+        "lat": 31.25861,
+        "lng": 121.45972,
+        "img": "SIPOQEXEPOWASOKO.jpg"
+    },
+    {
+        "city": "Kunshan",
+        "lat": 31.37762,
+        "lng": 120.95431,
+        "img": "GIJAWADUJAXAVUCE.jpg"
+    },
+    {
+        "city": "Yunfu",
+        "lat": 22.92833,
+        "lng": 112.03954,
+        "img": "WEXISITIBUJOJAJA.jpg"
+    },
+    {
+        "city": "Yantai",
+        "lat": 37.47649,
+        "lng": 121.44081,
+        "img": "MIJUREWELOZUCAZA.jpg"
+    },
+    {
+        "city": "Yangzhou",
+        "lat": 32.39722,
+        "lng": 119.43583,
+        "img": "YAQEHOPAWIPIGATO.jpg"
+    },
+    {
+        "city": "Yancheng",
+        "lat": 33.3575,
+        "lng": 120.1573,
+        "img": "SEGULULADEVOZUGI.jpg"
+    },
+    {
+        "city": "Tongshan",
+        "lat": 34.18045,
+        "lng": 117.15707,
+        "img": "SAGUJEZEVARIYAXO.jpg"
+    },
+    {
+        "city": "Xuchang",
+        "lat": 34.03189,
+        "lng": 113.86299,
+        "img": "QUGIBAXEWEPEXURA.jpg"
+    },
+    {
+        "city": "Xinyang",
+        "lat": 32.12278,
+        "lng": 114.06556,
+        "img": "VIGOWAHOMARIDECE.jpg"
+    },
+    {
+        "city": "Xinxiang",
+        "lat": 35.19033,
+        "lng": 113.80151,
+        "img": "QOYONUGIXAZUBELA.jpg"
+    },
+    {
+        "city": "Xining",
+        "lat": 36.62554,
+        "lng": 101.75739,
+        "img": "BEDEKOJALOBAWELI.jpg"
+    },
+    {
+        "city": "Xingtai",
+        "lat": 37.06306,
+        "lng": 114.49417,
+        "img": "VIREDAVOMOYEYIGU.jpg"
+    },
+    {
+        "city": "Xianyang",
+        "lat": 34.33778,
+        "lng": 108.70261,
+        "img": "JETUXUNOYEQAMORO.jpg"
+    },
+    {
+        "city": "Zhuhai",
+        "lat": 22.27694,
+        "lng": 113.56778,
+        "img": "JEZUDUFIJACUDEWU.jpg"
+    },
+    {
+        "city": "Xiangtan",
+        "lat": 27.85,
+        "lng": 112.9,
+        "img": "TIDANUQEJILEPOPI.jpg"
+    },
+    {
+        "city": "Xi'an",
+        "lat": 34.25833,
+        "lng": 108.92861,
+        "img": "JAWESANIFOBEBEYI.jpg"
+    },
+    {
+        "city": "Xiamen",
+        "lat": 24.47979,
+        "lng": 118.08187,
+        "img": "LIMOMOFOGANOGUMU.jpg"
+    },
+    {
+        "city": "Wuxi",
+        "lat": 31.56887,
+        "lng": 120.28857,
+        "img": "HEHAGUSUMOHORECU.jpg"
+    },
+    {
+        "city": "Changde",
+        "lat": 29.03205,
+        "lng": 111.69844,
+        "img": "QAXOVOQORIHUJURU.jpg"
+    },
+    {
+        "city": "Wuhu",
+        "lat": 31.33728,
+        "lng": 118.37351,
+        "img": "QIJIPILIDOPIBIQE.jpg"
+    },
+    {
+        "city": "Wuhan",
+        "lat": 30.58333,
+        "lng": 114.26667,
+        "img": "JIHEXOKAKAMIYAFU.jpg"
+    },
+    {
+        "city": "Wenzhou",
+        "lat": 27.99942,
+        "lng": 120.66682,
+        "img": "DAJISIVUCAQIWOMO.jpg"
+    },
+    {
+        "city": "Tianshui",
+        "lat": 34.57952,
+        "lng": 105.74238,
+        "img": "FUVIZUMEDOVIWAPO.jpg"
+    },
+    {
+        "city": "Tianjin",
+        "lat": 39.14222,
+        "lng": 117.17667,
+        "img": "JUCEPALIXERALIBE.jpg"
+    },
+    {
+        "city": "Tangshan",
+        "lat": 39.63333,
+        "lng": 118.18333,
+        "img": "WUPITAFEREQUBIMO.jpg"
+    },
+    {
+        "city": "Tanggu",
+        "lat": 39.02111,
+        "lng": 117.64694,
+        "img": "DAFAHIREPICOZAGA.jpg"
+    },
+    {
+        "city": "Taizhou",
+        "lat": 32.49069,
+        "lng": 119.90812,
+        "img": "ZEMOKOQOKASIGUPI.jpg"
+    },
+    {
+        "city": "Taiyuan",
+        "lat": 37.86944,
+        "lng": 112.56028,
+        "img": "GAXIHUKECOXIBIGE.jpg"
+    },
+    {
+        "city": "Tai'an",
+        "lat": 36.18528,
+        "lng": 117.12,
+        "img": "ZABUXUPUMAQIYEPA.jpg"
+    },
+    {
+        "city": "Shiyan",
+        "lat": 32.6475,
+        "lng": 110.77806,
+        "img": "QAJEMUZAMEFIXACI.jpg"
+    },
+    {
+        "city": "Shijiazhuang",
+        "lat": 38.04139,
+        "lng": 114.47861,
+        "img": "VOVAXAKURUGEMUQA.jpg"
+    },
+    {
+        "city": "Shenzhen",
+        "lat": 22.54554,
+        "lng": 114.0683,
+        "img": "WILIPEBIGOLIVARA.jpg"
+    },
+    {
+        "city": "Shaoguan",
+        "lat": 24.8,
+        "lng": 113.58333,
+        "img": "BIRIZUXEQUJUDEVO.jpg"
+    },
+    {
+        "city": "Shantou",
+        "lat": 23.36814,
+        "lng": 116.71479,
+        "img": "XEVAMOXIHAPISUNI.jpg"
+    },
+    {
+        "city": "Shanghai",
+        "lat": 31.22222,
+        "lng": 121.45806,
+        "img": "NAPIDUHEZEHUGECE.jpg"
+    },
+    {
+        "city": "Jieyang",
+        "lat": 23.5418,
+        "lng": 116.36581,
+        "img": "ZOVIWAFIGEGINOZU.jpg"
+    },
+    {
+        "city": "Qinhuangdao",
+        "lat": 39.93167,
+        "lng": 119.58833,
+        "img": "PUWEKIBUCIPERIQE.jpg"
+    },
+    {
+        "city": "Huai'an",
+        "lat": 33.58861,
+        "lng": 119.01917,
+        "img": "PUFAZAKABOTUXIYI.jpg"
+    },
+    {
+        "city": "Qingdao",
+        "lat": 36.06488,
+        "lng": 120.38042,
+        "img": "HUNAGIMEHAVAFOCE.jpg"
+    },
+    {
+        "city": "Puyang Chengguanzhen",
+        "lat": 35.70506,
+        "lng": 115.01409,
+        "img": "ZAKAXOSOSOPABEGA.jpg"
+    },
+    {
+        "city": "Puyang",
+        "lat": 29.45679,
+        "lng": 119.88872,
+        "img": "XASOPALOKUMIKOBA.jpg"
+    },
+    {
+        "city": "Pingdingshan",
+        "lat": 33.73847,
+        "lng": 113.30119,
+        "img": "FOQURARIDURIPESO.jpg"
+    },
+    {
+        "city": "Ningbo",
+        "lat": 29.87819,
+        "lng": 121.54945,
+        "img": "BORETOZUZEWUVEWU.jpg"
+    },
+    {
+        "city": "Neijiang",
+        "lat": 29.58354,
+        "lng": 105.06216,
+        "img": "QEPOTIQOSULEKEFO.jpg"
+    },
+    {
+        "city": "Nantong",
+        "lat": 32.03028,
+        "lng": 120.87472,
+        "img": "HEBIPAZEFUGURUWU.jpg"
+    },
+    {
+        "city": "Nanning",
+        "lat": 22.81667,
+        "lng": 108.31667,
+        "img": "TAROJEBIYUDAMIWU.jpg"
+    },
+    {
+        "city": "Nanjing",
+        "lat": 32.06167,
+        "lng": 118.77778,
+        "img": "RIWILAZEXIZIQIDE.jpg"
+    },
+    {
+        "city": "Nanchong",
+        "lat": 30.79508,
+        "lng": 106.08473,
+        "img": "BUJOVOBOFULAKAZO.jpg"
+    },
+    {
+        "city": "Nanchang",
+        "lat": 28.68396,
+        "lng": 115.85306,
+        "img": "DAZOTOLOCABEKIQO.jpg"
+    },
+    {
+        "city": "Luoyang",
+        "lat": 34.68361,
+        "lng": 112.45361,
+        "img": "ROFAXOVOMOLUZECI.jpg"
+    },
+    {
+        "city": "Luancheng",
+        "lat": 37.87917,
+        "lng": 114.65167,
+        "img": "TAQEBEJIWAFODEXU.jpg"
+    },
+    {
+        "city": "Guankou",
+        "lat": 28.15861,
+        "lng": 113.62709,
+        "img": "RUWICUHULERIVAQO.jpg"
+    },
+    {
+        "city": "Lanzhou",
+        "lat": 36.05701,
+        "lng": 103.83987,
+        "img": "TALOFIVOWUVIKAWU.jpg"
+    },
+    {
+        "city": "Langfang",
+        "lat": 39.50972,
+        "lng": 116.69472,
+        "img": "VOLEJOLEYOMUQIBE.jpg"
+    },
+    {
+        "city": "Kunming",
+        "lat": 25.03889,
+        "lng": 102.71833,
+        "img": "BOFEFAMAFEDAJAGI.jpg"
+    },
+    {
+        "city": "Kaifeng",
+        "lat": 34.7986,
+        "lng": 114.30742,
+        "img": "WADISAGOTUYUXURI.jpg"
+    },
+    {
+        "city": "Jinan",
+        "lat": 36.66833,
+        "lng": 116.99722,
+        "img": "GUBUGOQOGADEMAVU.jpg"
+    },
+    {
+        "city": "Jiaozuo",
+        "lat": 35.23972,
+        "lng": 113.23306,
+        "img": "FITUXOCEXIKOZAQI.jpg"
+    },
+    {
+        "city": "Jiangmen",
+        "lat": 22.58333,
+        "lng": 113.08333,
+        "img": "WIFETEPEBIWIGUVO.jpg"
+    },
+    {
+        "city": "Huangshi",
+        "lat": 30.24706,
+        "lng": 115.04814,
+        "img": "XUSULIWEHOFUGAFO.jpg"
+    },
+    {
+        "city": "Huainan",
+        "lat": 32.62639,
+        "lng": 116.99694,
+        "img": "PIVINOROHIKOVERU.jpg"
+    },
+    {
+        "city": "Huaibei",
+        "lat": 33.97444,
+        "lng": 116.79167,
+        "img": "PIPUXEYOPAXIQORI.jpg"
+    },
+    {
+        "city": "Hengyang",
+        "lat": 26.88946,
+        "lng": 112.61888,
+        "img": "YOQAHOQIPUKAFIQO.jpg"
+    },
+    {
+        "city": "Hefei",
+        "lat": 31.86389,
+        "lng": 117.28083,
+        "img": "LOXUJAYAPOMOMAYE.jpg"
+    },
+    {
+        "city": "Hangzhou",
+        "lat": 30.29365,
+        "lng": 120.16142,
+        "img": "VIBIHONAWUWIRECA.jpg"
+    },
+    {
+        "city": "Handan",
+        "lat": 36.60056,
+        "lng": 114.46778,
+        "img": "YESAHUNEPECASAWA.jpg"
+    },
+    {
+        "city": "Haikou",
+        "lat": 20.04583,
+        "lng": 110.34167,
+        "img": "BOTAMEHAFESIDOBU.jpg"
+    },
+    {
+        "city": "Guli",
+        "lat": 28.88162,
+        "lng": 120.03308,
+        "img": "NICIFOQUBUHATOQA.jpg"
+    },
+    {
+        "city": "Guiyang",
+        "lat": 26.58333,
+        "lng": 106.71667,
+        "img": "FICEWEDEYOLISIRA.jpg"
+    },
+    {
+        "city": "Guilin",
+        "lat": 25.28194,
+        "lng": 110.28639,
+        "img": "FEHODEJAGAQAQAJA.jpg"
+    },
+    {
+        "city": "Guangzhou",
+        "lat": 23.11667,
+        "lng": 113.25,
+        "img": "VOBELORAXEFIMUCO.jpg"
+    },
+    {
+        "city": "Fuzhou",
+        "lat": 26.06139,
+        "lng": 119.30611,
+        "img": "QINOTELEXIGARUJO.jpg"
+    },
+    {
+        "city": "Foshan",
+        "lat": 23.02677,
+        "lng": 113.13148,
+        "img": "SIFELUNUWELIZAMU.jpg"
+    },
+    {
+        "city": "Dongguan",
+        "lat": 23.01797,
+        "lng": 113.74866,
+        "img": "LOYILEGAQUPUNEKO.jpg"
+    },
+    {
+        "city": "Lijiang",
+        "lat": 26.86879,
+        "lng": 100.22072,
+        "img": "JUGIZEJAHUSOHUGU.jpg"
+    },
+    {
+        "city": "Dalian",
+        "lat": 38.91222,
+        "lng": 121.60222,
+        "img": "NIPACIMENEFUVIFI.jpg"
+    },
+    {
+        "city": "Chongqing",
+        "lat": 29.56278,
+        "lng": 106.55278,
+        "img": "MEREBOYUNUKUWAPE.jpg"
+    },
+    {
+        "city": "Chengdu",
+        "lat": 30.66667,
+        "lng": 104.06667,
+        "img": "BIWUYAGOZULOLEVA.jpg"
+    },
+    {
+        "city": "Changzhou",
+        "lat": 31.77359,
+        "lng": 119.95401,
+        "img": "RILESAZEPEPUQAGO.jpg"
+    },
+    {
+        "city": "Changzhi",
+        "lat": 35.20889,
+        "lng": 111.73861,
+        "img": "HAPIHAZAHEGIRIYI.jpg"
+    },
+    {
+        "city": "Changsha",
+        "lat": 28.19874,
+        "lng": 112.97087,
+        "img": "NEFAPOSAXAHITEJU.jpg"
+    },
+    {
+        "city": "Cangzhou",
+        "lat": 38.31667,
+        "lng": 116.86667,
+        "img": "HERUDIKUQUBIBUCE.jpg"
+    },
+    {
+        "city": "Bengbu",
+        "lat": 32.94083,
+        "lng": 117.36083,
+        "img": "CUNEDOBUZIKOBORO.jpg"
+    },
+    {
+        "city": "Beijing",
+        "lat": 39.9075,
+        "lng": 116.39723,
+        "img": "GEPEZUGIWIKEKESA.jpg"
+    },
+    {
+        "city": "Baoding",
+        "lat": 38.85111,
+        "lng": 115.49028,
+        "img": "MEKIKEQEGIBOZEXO.jpg"
+    },
+    {
+        "city": "Shangyu",
+        "lat": 30.01556,
+        "lng": 120.87111,
+        "img": "QICIPOGOKUMOGAGU.jpg"
+    },
+    {
+        "city": "Suzhou",
+        "lat": 31.30408,
+        "lng": 120.59538,
+        "img": "SIFAGUSUZOYUHUPI.jpg"
+    },
+    {
+        "city": "Zhongshan",
+        "lat": 21.31992,
+        "lng": 110.5723,
+        "img": "GIDOHEXIWAPURERA.jpg"
+    },
+    {
+        "city": "Dadonghai",
+        "lat": 18.22056,
+        "lng": 109.51028,
+        "img": "SAWISODOPOVETASU.jpg"
+    },
+    {
+        "city": "Yueyang",
+        "lat": 29.37455,
+        "lng": 113.09481,
+        "img": "NANUFUPILOGOVIQI.jpg"
+    },
+    {
+        "city": "Zhangjiakou",
+        "lat": 40.81,
+        "lng": 114.87944,
+        "img": "RUHIDEMOMUXEQEPA.jpg"
+    },
+    {
+        "city": "Yingkou",
+        "lat": 40.66482,
+        "lng": 122.22833,
+        "img": "TEPIGOVUKEYUFENO.jpg"
+    },
+    {
+        "city": "Tonghua",
+        "lat": 41.71972,
+        "lng": 125.92639,
+        "img": "CIBILOJEZEWOQIDO.jpg"
+    },
+    {
+        "city": "Siping",
+        "lat": 43.16143,
+        "lng": 124.37785,
+        "img": "XEMOSUGALOPUSIHE.jpg"
+    },
+    {
+        "city": "Shuangyashan",
+        "lat": 46.63611,
+        "lng": 131.15389,
+        "img": "QAKUFODEXIMIHOCA.jpg"
+    },
+    {
+        "city": "Shenyang",
+        "lat": 41.79222,
+        "lng": 123.43278,
+        "img": "QEPIMAMICABABITE.jpg"
+    },
+    {
+        "city": "Qiqihar",
+        "lat": 47.34088,
+        "lng": 123.96045,
+        "img": "HAPARAJEYICABEVO.jpg"
+    },
+    {
+        "city": "Panshan",
+        "lat": 41.18806,
+        "lng": 122.04944,
+        "img": "WIFUSABAWIVEWIGU.jpg"
+    },
+    {
+        "city": "Mudanjiang",
+        "lat": 44.58333,
+        "lng": 129.6,
+        "img": "NECORODIKUREBUWU.jpg"
+    },
+    {
+        "city": "Liaoyang",
+        "lat": 41.27194,
+        "lng": 123.17306,
+        "img": "RIWABEBOROROJUXO.jpg"
+    },
+    {
+        "city": "Jinzhou",
+        "lat": 41.10778,
+        "lng": 121.14167,
+        "img": "HISAQUNIPEWOCIWE.jpg"
+    },
+    {
+        "city": "Jilin",
+        "lat": 43.85083,
+        "lng": 126.56028,
+        "img": "MOHIFAMAGUDATOFA.jpg"
+    },
+    {
+        "city": "Jiamusi",
+        "lat": 46.79927,
+        "lng": 130.31633,
+        "img": "DOMAJESICEZIMULE.jpg"
+    },
+    {
+        "city": "Hohhot",
+        "lat": 40.81056,
+        "lng": 111.65222,
+        "img": "PUQOKUPILENUFECA.jpg"
+    },
+    {
+        "city": "Hegang",
+        "lat": 47.35118,
+        "lng": 130.30012,
+        "img": "KIHEMOMEBEZAYARI.jpg"
+    },
+    {
+        "city": "Harbin",
+        "lat": 45.75,
+        "lng": 126.65,
+        "img": "JAXODIBOLAXEZAYI.jpg"
+    },
+    {
+        "city": "Fuxin",
+        "lat": 42.01556,
+        "lng": 121.65889,
+        "img": "HENEGOFENUJUBOCA.jpg"
+    },
+    {
+        "city": "Fushun",
+        "lat": 41.88669,
+        "lng": 123.94363,
+        "img": "BIDOFUVEROTIBAFA.jpg"
+    },
+    {
+        "city": "Datong",
+        "lat": 40.09361,
+        "lng": 113.29139,
+        "img": "RIYAHIPISUPATACI.jpg"
+    },
+    {
+        "city": "Dandong",
+        "lat": 40.12917,
+        "lng": 124.39472,
+        "img": "KODUGAVIJEJEBAKU.jpg"
+    },
+    {
+        "city": "Changchun",
+        "lat": 43.88,
+        "lng": 125.32278,
+        "img": "PUFUHOPAKETOHEPA.jpg"
+    },
+    {
+        "city": "Benxi",
+        "lat": 41.28861,
+        "lng": 123.765,
+        "img": "GOYUFURIZEVOSOJA.jpg"
+    },
+    {
+        "city": "Baotou",
+        "lat": 40.58337,
+        "lng": 110.01669,
+        "img": "HUZUXOCUVARELIQU.jpg"
+    },
+    {
+        "city": "Anshan",
+        "lat": 41.12361,
+        "lng": 122.99,
+        "img": "CAFOQUHOQIMERAJI.jpg"
+    },
+    {
+        "city": "Changshu",
+        "lat": 31.64615,
+        "lng": 120.74221,
+        "img": "YAGIRAVODOWEBUWU.jpg"
+    },
+    {
+        "city": "Zhucheng",
+        "lat": 35.99502,
+        "lng": 119.40259,
+        "img": "SUNETALUJENATIDA.jpg"
+    },
+    {
+        "city": "Ordos",
+        "lat": 39.6086,
+        "lng": 109.78157,
+        "img": "KEXUCAWIZIKEMACU.jpg"
+    },
+    {
+        "city": "Bayan Nur",
+        "lat": 40.74143,
+        "lng": 107.38599,
+        "img": "ZOWEBIZEPEXIPIJU.jpg"
+    },
+    {
+        "city": "Medellin",
+        "lat": 6.25184,
+        "lng": -75.56359,
+        "img": "BIWETESIBIBAFABE.jpg"
+    },
+    {
+        "city": "Cucuta",
+        "lat": 7.89391,
+        "lng": -72.50782,
+        "img": "QEHAJEPOHAYOXIHU.jpg"
+    },
+    {
+        "city": "Cartagena",
+        "lat": 10.39972,
+        "lng": -75.51444,
+        "img": "GUDOHEKADUVODEFE.jpg"
+    },
+    {
+        "city": "Cali",
+        "lat": 3.43722,
+        "lng": -76.5225,
+        "img": "XIJUHIXUFECAXUYE.jpg"
+    },
+    {
+        "city": "Bucaramanga",
+        "lat": 7.12539,
+        "lng": -73.1198,
+        "img": "GISOXETUDOXAKUBU.jpg"
+    },
+    {
+        "city": "Bogota",
+        "lat": 4.60971,
+        "lng": -74.08175,
+        "img": "QAWANITIXUQETEJE.jpg"
+    },
+    {
+        "city": "Barranquilla",
+        "lat": 10.96854,
+        "lng": -74.78132,
+        "img": "TEROXOXOFOLICONO.jpg"
+    },
+    {
+        "city": "Santiago de Cuba",
+        "lat": 20.02083,
+        "lng": -75.82667,
+        "img": "ZUBAGACOZALUBEPI.jpg"
+    },
+    {
+        "city": "Havana",
+        "lat": 23.13302,
+        "lng": -82.38304,
+        "img": "BUJOFUVIDETUDAZU.jpg"
+    },
+    {
+        "city": "Prague",
+        "lat": 50.08804,
+        "lng": 14.42076,
+        "img": "YUJOTOJOXILILEHI.jpg"
+    },
+    {
+        "city": "Stuttgart",
+        "lat": 48.78232,
+        "lng": 9.17702,
+        "img": "ZUGAGONASABIRUZA.jpg"
+    },
+    {
+        "city": "Munich",
+        "lat": 48.13743,
+        "lng": 11.57549,
+        "img": "PURUCISIPUTIPABA.jpg"
+    },
+    {
+        "city": "Leipzig",
+        "lat": 51.33962,
+        "lng": 12.37129,
+        "img": "LEGELUHIBIVIBOJI.jpg"
+    },
+    {
+        "city": "Koln",
+        "lat": 50.93333,
+        "lng": 6.95,
+        "img": "GIRAXEDILAVEKEBE.jpg"
+    },
+    {
+        "city": "Hannover",
+        "lat": 52.37052,
+        "lng": 9.73322,
+        "img": "ZIFAREFIFIXIDAWI.jpg"
+    },
+    {
+        "city": "Hamburg",
+        "lat": 53.55073,
+        "lng": 9.99302,
+        "img": "LIVITEKEDIBUGALO.jpg"
+    },
+    {
+        "city": "Frankfurt",
+        "lat": 50.11552,
+        "lng": 8.68417,
+        "img": "QIDISEKILIRIDOTE.jpg"
+    },
+    {
+        "city": "Essen",
+        "lat": 51.45657,
+        "lng": 7.01228,
+        "img": "TUGAFUNIFOPEVIGA.jpg"
+    },
+    {
+        "city": "Dusseldorf",
+        "lat": 51.22172,
+        "lng": 6.77616,
+        "img": "MUVUDAMEZISIZIHE.jpg"
+    },
+    {
+        "city": "Duisburg",
+        "lat": 51.43247,
+        "lng": 6.76516,
+        "img": "FIQUYOWOYOPECUJO.jpg"
+    },
+    {
+        "city": "Dortmund",
+        "lat": 51.51494,
+        "lng": 7.466,
+        "img": "ROWEXURITIDEMERI.jpg"
+    },
+    {
+        "city": "Bremen",
+        "lat": 53.07582,
+        "lng": 8.80717,
+        "img": "JUPITEJUKOROXEFI.jpg"
+    },
+    {
+        "city": "Berlin",
+        "lat": 52.52437,
+        "lng": 13.41053,
+        "img": "LUYAFATUKOYOLEKU.jpg"
+    },
+    {
+        "city": "Djibouti",
+        "lat": 11.58901,
+        "lng": 43.14503,
+        "img": "FOHIXEDOPAGOVUFO.jpg"
+    },
+    {
+        "city": "Copenhagen",
+        "lat": 55.67594,
+        "lng": 12.56553,
+        "img": "WAKIRISONOKECORI.jpg"
+    },
+    {
+        "city": "Santo Domingo",
+        "lat": 18.47186,
+        "lng": -69.89232,
+        "img": "SONULUROKAWUKAPO.jpg"
+    },
+    {
+        "city": "Santiago de los Caballeros",
+        "lat": 19.4517,
+        "lng": -70.69703,
+        "img": "SOCAVOQUDENAMAJE.jpg"
+    },
+    {
+        "city": "Oran",
+        "lat": 35.69906,
+        "lng": -0.63588,
+        "img": "WUZOVEKARECUVISE.jpg"
+    },
+    {
+        "city": "Algiers",
+        "lat": 36.73225,
+        "lng": 3.08746,
+        "img": "SOMOBASUKIWITEPI.jpg"
+    },
+    {
+        "city": "Quito",
+        "lat": -0.22985,
+        "lng": -78.52495,
+        "img": "VUVUZEYEREDITANI.jpg"
+    },
+    {
+        "city": "Guayaquil",
+        "lat": -2.19616,
+        "lng": -79.88621,
+        "img": "JEJEHUYIPUWUFATI.jpg"
+    },
+    {
+        "city": "Port Said",
+        "lat": 31.26531,
+        "lng": 32.3019,
+        "img": "DAWEYOJIPEDAFIMU.jpg"
+    },
+    {
+        "city": "Cairo",
+        "lat": 30.06263,
+        "lng": 31.24967,
+        "img": "VEJEBICOFIXEMAKI.jpg"
+    },
+    {
+        "city": "Giza",
+        "lat": 30.00944,
+        "lng": 31.20861,
+        "img": "GAWUFUFIYORISOYI.jpg"
+    },
+    {
+        "city": "Alexandria",
+        "lat": 31.20176,
+        "lng": 29.91582,
+        "img": "TOXOGIXAZEVEGOJA.jpg"
+    },
+    {
+        "city": "Asmara",
+        "lat": 15.33805,
+        "lng": 38.93184,
+        "img": "NADUHOQASALETEQI.jpg"
+    },
+    {
+        "city": "Valencia",
+        "lat": 39.46975,
+        "lng": -0.37739,
+        "img": "COWEQEBUNIBERAZU.jpg"
+    },
+    {
+        "city": "Sevilla",
+        "lat": 37.38283,
+        "lng": -5.97317,
+        "img": "HOTOPIJIHAZEHEPA.jpg"
+    },
+    {
+        "city": "Malaga",
+        "lat": 36.72016,
+        "lng": -4.42034,
+        "img": "REGOQUSUDOYINEMA.jpg"
+    },
+    {
+        "city": "Zaragoza",
+        "lat": 41.65606,
+        "lng": -0.87734,
+        "img": "LUCIQIZANUFUHEYO.jpg"
+    },
+    {
+        "city": "Madrid",
+        "lat": 40.4165,
+        "lng": -3.70256,
+        "img": "JIPOPEHALOYOSORA.jpg"
+    },
+    {
+        "city": "Barcelona",
+        "lat": 41.38879,
+        "lng": 2.15899,
+        "img": "QERETINUZESUJOWO.jpg"
+    },
+    {
+        "city": "Addis Ababa",
+        "lat": 9.02497,
+        "lng": 38.74689,
+        "img": "WIKOKULEXOJUWUQE.jpg"
+    },
+    {
+        "city": "Helsinki",
+        "lat": 60.16952,
+        "lng": 24.93545,
+        "img": "RUQEYUMAJONELOZE.jpg"
+    },
+    {
+        "city": "Paris",
+        "lat": 48.85341,
+        "lng": 2.3488,
+        "img": "MEWEVIHEMIYABEYU.jpg"
+    },
+    {
+        "city": "Marseille",
+        "lat": 43.29695,
+        "lng": 5.38107,
+        "img": "MUKECAROSOYUZUWI.jpg"
+    },
+    {
+        "city": "Libreville",
+        "lat": 0.39241,
+        "lng": 9.45356,
+        "img": "GEYAKIZEYETIJIZI.jpg"
+    },
+    {
+        "city": "Sheffield",
+        "lat": 53.38297,
+        "lng": -1.4659,
+        "img": "SITENOHEGIKEVEXA.jpg"
+    },
+    {
+        "city": "Nottingham",
+        "lat": 52.9536,
+        "lng": -1.15047,
+        "img": "ZUXUFADEJUPAJERI.jpg"
+    },
+    {
+        "city": "London",
+        "lat": 51.50853,
+        "lng": -0.12574,
+        "img": "XILIBIDIVOVATIPA.jpg"
+    },
+    {
+        "city": "Liverpool",
+        "lat": 53.41058,
+        "lng": -2.97794,
+        "img": "QEVESIWOBONEMILI.jpg"
+    },
+    {
+        "city": "Leicester",
+        "lat": 52.6386,
+        "lng": -1.13169,
+        "img": "NOSEPIJUTISOPURU.jpg"
+    },
+    {
+        "city": "Glasgow",
+        "lat": 55.86515,
+        "lng": -4.25763,
+        "img": "TIQOKOQIHUJUMOGU.jpg"
+    },
+    {
+        "city": "Bristol",
+        "lat": 51.45523,
+        "lng": -2.59665,
+        "img": "PISAFUHAHEHICOWO.jpg"
+    },
+    {
+        "city": "Birmingham",
+        "lat": 52.48142,
+        "lng": -1.89983,
+        "img": "KEBOPIRAGEHAMUDO.jpg"
+    },
+    {
+        "city": "Tbilisi",
+        "lat": 41.69411,
+        "lng": 44.83368,
+        "img": "SUNUROTAGIHODIHO.jpg"
+    },
+    {
+        "city": "Kumasi",
+        "lat": 6.68848,
+        "lng": -1.62443,
+        "img": "WUGOJOFANAWATOQA.jpg"
+    },
+    {
+        "city": "Accra",
+        "lat": 5.55602,
+        "lng": -0.1969,
+        "img": "WEXAPIFAKOTEPERU.jpg"
+    },
+    {
+        "city": "Conakry",
+        "lat": 9.53795,
+        "lng": -13.67729,
+        "img": "JOBUGOFIHELIQUCO.jpg"
+    },
+    {
+        "city": "Camayenne",
+        "lat": 9.535,
+        "lng": -13.68778,
+        "img": "BOPEYUSAPEGIVELE.jpg"
+    },
+    {
+        "city": "Athens",
+        "lat": 37.98376,
+        "lng": 23.72784,
+        "img": "FAFIJISUXOHOGOJU.jpg"
+    },
+    {
+        "city": "Guatemala City",
+        "lat": 14.64072,
+        "lng": -90.51327,
+        "img": "JACIJOTALEXOBIRE.jpg"
+    },
+    {
+        "city": "Hong Kong",
+        "lat": 22.27832,
+        "lng": 114.17469,
+        "img": "FOCOPOMUGAFOFISA.jpg"
+    },
+    {
+        "city": "Tegucigalpa",
+        "lat": 14.0818,
+        "lng": -87.20681,
+        "img": "XOKOZOJEWEYUJEHO.jpg"
+    },
+    {
+        "city": "Zagreb",
+        "lat": 45.81444,
+        "lng": 15.97798,
+        "img": "COKUXOCAHABUNIWU.jpg"
+    },
+    {
+        "city": "Port-au-Prince",
+        "lat": 18.54349,
+        "lng": -72.33881,
+        "img": "QISAVOXITIJETEMA.jpg"
+    },
+    {
+        "city": "Budapest",
+        "lat": 47.49835,
+        "lng": 19.04045,
+        "img": "TEMEYEXOWELECOPA.jpg"
+    },
+    {
+        "city": "Medan",
+        "lat": 3.58333,
+        "lng": 98.66667,
+        "img": "ZUSURILAGEWULAHU.jpg"
+    },
+    {
+        "city": "Yogyakarta",
+        "lat": -7.80139,
+        "lng": 110.36472,
+        "img": "LAWUWODUPARAWEXI.jpg"
+    },
+    {
+        "city": "Makassar",
+        "lat": -5.14861,
+        "lng": 119.43194,
+        "img": "PECOCOFOGICEGINU.jpg"
+    },
+    {
+        "city": "Bandar Lampung",
+        "lat": -5.42917,
+        "lng": 105.26111,
+        "img": "QAPEJIFOTEBESUPU.jpg"
+    },
+    {
+        "city": "Tangerang",
+        "lat": -6.17806,
+        "lng": 106.63,
+        "img": "YOMUDISAPIWULEQO.jpg"
+    },
+    {
+        "city": "Surakarta",
+        "lat": -7.55611,
+        "lng": 110.83167,
+        "img": "TOQISIQIHAPIDEDI.jpg"
+    },
+    {
+        "city": "Surabaya",
+        "lat": -7.24917,
+        "lng": 112.75083,
+        "img": "RUCUJOJELIKOHIGO.jpg"
+    },
+    {
+        "city": "Situbondo",
+        "lat": -7.70623,
+        "lng": 114.00976,
+        "img": "ROGOWERAFUFUYURA.jpg"
+    },
+    {
+        "city": "Semarang",
+        "lat": -6.99306,
+        "lng": 110.42083,
+        "img": "GEPUJIVEXAZUWUJA.jpg"
+    },
+    {
+        "city": "Pekanbaru",
+        "lat": 0.51667,
+        "lng": 101.44167,
+        "img": "QUFUPOSIJOREWOJU.jpg"
+    },
+    {
+        "city": "Palembang",
+        "lat": -2.91673,
+        "lng": 104.7458,
+        "img": "REXIFIJIDEQUTEJA.jpg"
+    },
+    {
+        "city": "Padang",
+        "lat": -0.94924,
+        "lng": 100.35427,
+        "img": "NOQAMOCEHUVOZOLO.jpg"
+    },
+    {
+        "city": "Malang",
+        "lat": -7.9797,
+        "lng": 112.6304,
+        "img": "KACAYUFUXUXANAJU.jpg"
+    },
+    {
+        "city": "Jakarta",
+        "lat": -6.21462,
+        "lng": 106.84513,
+        "img": "TAHIHEPAHAVOXISU.jpg"
+    },
+    {
+        "city": "Depok",
+        "lat": -6.4,
+        "lng": 106.81861,
+        "img": "QUWOLUQAWADOMOPA.jpg"
+    },
+    {
+        "city": "Denpasar",
+        "lat": -8.65,
+        "lng": 115.21667,
+        "img": "HECINULUBUVINARO.jpg"
+    },
+    {
+        "city": "Bogor",
+        "lat": -6.59444,
+        "lng": 106.78917,
+        "img": "MEDIDIHIDEVACAMA.jpg"
+    },
+    {
+        "city": "Bekasi",
+        "lat": -6.2349,
+        "lng": 106.9896,
+        "img": "DOMAQEROGIXUKOGO.jpg"
+    },
+    {
+        "city": "Banjarmasin",
+        "lat": -3.31987,
+        "lng": 114.59075,
+        "img": "CEPIMEPETAFEZEYA.jpg"
+    },
+    {
+        "city": "Bandung",
+        "lat": -6.92222,
+        "lng": 107.60694,
+        "img": "MAJUPOVEWUHEKEFA.jpg"
+    },
+    {
+        "city": "Batam",
+        "lat": 1.14937,
+        "lng": 104.02491,
+        "img": "VOGAVUZUDAKIPAFE.jpg"
+    },
+    {
+        "city": "Balikpapan",
+        "lat": -1.24204,
+        "lng": 116.89419,
+        "img": "WUXUVAYELIZINAZU.jpg"
+    },
+    {
+        "city": "South Tangerang",
+        "lat": -6.28862,
+        "lng": 106.71789,
+        "img": "MOQUREVANUDUROPE.jpg"
+    },
+    {
+        "city": "Dublin",
+        "lat": 53.33306,
+        "lng": -6.24889,
+        "img": "HACATAWIGOLOPIXO.jpg"
+    },
+    {
+        "city": "Jerusalem",
+        "lat": 31.76904,
+        "lng": 35.21633,
+        "img": "YIDUHEFAKOYAPORU.jpg"
+    },
+    {
+        "city": "Warangal",
+        "lat": 18,
+        "lng": 79.58333,
+        "img": "SAFOCECEZIFEXUZU.jpg"
+    },
+    {
+        "city": "Visakhapatnam",
+        "lat": 17.68009,
+        "lng": 83.20161,
+        "img": "FOGELEGOKAHIDOFU.jpg"
+    },
+    {
+        "city": "Vijayawada",
+        "lat": 16.50745,
+        "lng": 80.6466,
+        "img": "NUYAMOZIDODOSUVI.jpg"
+    },
+    {
+        "city": "Varanasi",
+        "lat": 25.31668,
+        "lng": 83.01041,
+        "img": "ZETEXOHABOHAJURU.jpg"
+    },
+    {
+        "city": "Vadodara",
+        "lat": 22.29941,
+        "lng": 73.20812,
+        "img": "DUPAFIZOVOYOQITO.jpg"
+    },
+    {
+        "city": "Ulhasnagar",
+        "lat": 19.21667,
+        "lng": 73.15,
+        "img": "NOCUREKUYUYAJATA.jpg"
+    },
+    {
+        "city": "Thiruvananthapuram",
+        "lat": 8.4855,
+        "lng": 76.94924,
+        "img": "GUGOWUTOTOSUSIRI.jpg"
+    },
+    {
+        "city": "Tirunelveli",
+        "lat": 8.72742,
+        "lng": 77.6838,
+        "img": "KITEHISACAHONITO.jpg"
+    },
+    {
+        "city": "Tiruchirappalli",
+        "lat": 10.8155,
+        "lng": 78.69651,
+        "img": "GUXECIZOPAPASEQU.jpg"
+    },
+    {
+        "city": "Thane",
+        "lat": 19.19704,
+        "lng": 72.96355,
+        "img": "DUKAWUDIZIZELAWA.jpg"
+    },
+    {
+        "city": "Teni",
+        "lat": 10.01115,
+        "lng": 77.47772,
+        "img": "BOKOHEQUYOLOSOTI.jpg"
+    },
+    {
+        "city": "Surat",
+        "lat": 21.19594,
+        "lng": 72.83023,
+        "img": "PEKISICIDEFAGAFE.jpg"
+    },
+    {
+        "city": "Srinagar",
+        "lat": 34.08565,
+        "lng": 74.80555,
+        "img": "LOPUTULEVERUREFI.jpg"
+    },
+    {
+        "city": "Solapur",
+        "lat": 17.67152,
+        "lng": 75.91044,
+        "img": "POFACUDONILAMEJA.jpg"
+    },
+    {
+        "city": "Siliguri",
+        "lat": 26.71004,
+        "lng": 88.42851,
+        "img": "DERIDERONEMUPUQE.jpg"
+    },
+    {
+        "city": "Sangli",
+        "lat": 16.85438,
+        "lng": 74.56417,
+        "img": "ZADEQIBECEBIXESI.jpg"
+    },
+    {
+        "city": "Salem",
+        "lat": 11.65376,
+        "lng": 78.15538,
+        "img": "HIVARETOJELESICO.jpg"
+    },
+    {
+        "city": "Raurkela",
+        "lat": 22.22496,
+        "lng": 84.86414,
+        "img": "JENULUJUTEQOHITA.jpg"
+    },
+    {
+        "city": "Ranchi",
+        "lat": 23.34316,
+        "lng": 85.3094,
+        "img": "LUPEMEWOLUQATIJI.jpg"
+    },
+    {
+        "city": "Rajkot",
+        "lat": 22.29161,
+        "lng": 70.79322,
+        "img": "DABALAVUYUWOFEHU.jpg"
+    },
+    {
+        "city": "Raipur",
+        "lat": 21.23333,
+        "lng": 81.63333,
+        "img": "VESEJEYITIWAXIGU.jpg"
+    },
+    {
+        "city": "Pune",
+        "lat": 18.51957,
+        "lng": 73.85535,
+        "img": "CICUBUXUMINATEDI.jpg"
+    },
+    {
+        "city": "Pimpri",
+        "lat": 18.62292,
+        "lng": 73.80696,
+        "img": "TOTEVONUQUFAJOJU.jpg"
+    },
+    {
+        "city": "Patna",
+        "lat": 25.59408,
+        "lng": 85.13563,
+        "img": "NIQONOYUHAHOCUVA.jpg"
+    },
+    {
+        "city": "Nowrangapur",
+        "lat": 19.23114,
+        "lng": 82.54826,
+        "img": "XEZAHUTEKIJEBUZU.jpg"
+    },
+    {
+        "city": "Nashik",
+        "lat": 19.99727,
+        "lng": 73.79096,
+        "img": "VEKEKUYADERUYATO.jpg"
+    },
+    {
+        "city": "Narela",
+        "lat": 28.85267,
+        "lng": 77.09288,
+        "img": "PUWIQOROZOHEVOZE.jpg"
+    },
+    {
+        "city": "Nanded",
+        "lat": 19.16023,
+        "lng": 77.31497,
+        "img": "NAHONUXAFEWUCUBE.jpg"
+    },
+    {
+        "city": "Najafgarh",
+        "lat": 28.60922,
+        "lng": 76.97982,
+        "img": "YABIXOHAFOXIKOHU.jpg"
+    },
+    {
+        "city": "Nagpur",
+        "lat": 21.14631,
+        "lng": 79.08491,
+        "img": "ZIPIZAHILAHEPAWI.jpg"
+    },
+    {
+        "city": "Mysore",
+        "lat": 12.29791,
+        "lng": 76.63925,
+        "img": "JIQEWIPEMAQEGEGI.jpg"
+    },
+    {
+        "city": "Moradabad",
+        "lat": 28.83893,
+        "lng": 78.77684,
+        "img": "NIXOPOROGUZUVOKU.jpg"
+    },
+    {
+        "city": "Meerut",
+        "lat": 28.98002,
+        "lng": 77.70636,
+        "img": "PEXIBESEDECULUBE.jpg"
+    },
+    {
+        "city": "Madurai",
+        "lat": 9.919,
+        "lng": 78.11953,
+        "img": "PITUMIVUBANIDARU.jpg"
+    },
+    {
+        "city": "Chennai",
+        "lat": 13.08784,
+        "lng": 80.27847,
+        "img": "HAZODIJUMOLUXUCE.jpg"
+    },
+    {
+        "city": "Ludhiana",
+        "lat": 30.91204,
+        "lng": 75.85379,
+        "img": "DIGAVANUYOLUBUVE.jpg"
+    },
+    {
+        "city": "Lucknow",
+        "lat": 26.83928,
+        "lng": 80.92313,
+        "img": "KOVOYATEZABEGIRO.jpg"
+    },
+    {
+        "city": "Kota",
+        "lat": 25.18254,
+        "lng": 75.83907,
+        "img": "SABEDEPEMOVORIXU.jpg"
+    },
+    {
+        "city": "Kolhapur",
+        "lat": 16.69563,
+        "lng": 74.23167,
+        "img": "NOXALALUZEFAVANI.jpg"
+    },
+    {
+        "city": "Karol Bagh",
+        "lat": 28.65136,
+        "lng": 77.19072,
+        "img": "GIWIHUZUSULUJEMA.jpg"
+    },
+    {
+        "city": "Kanpur",
+        "lat": 26.46523,
+        "lng": 80.34975,
+        "img": "MALOXODECUHERARO.jpg"
+    },
+    {
+        "city": "Kalyan",
+        "lat": 19.2437,
+        "lng": 73.13554,
+        "img": "HOSICIJUNIPEKADU.jpg"
+    },
+    {
+        "city": "Jalandhar",
+        "lat": 31.32556,
+        "lng": 75.57917,
+        "img": "TIWADEVOBIFODUFU.jpg"
+    },
+    {
+        "city": "Jodhpur",
+        "lat": 26.26841,
+        "lng": 73.00594,
+        "img": "QOQULUVIGIHALUGE.jpg"
+    },
+    {
+        "city": "Jamshedpur",
+        "lat": 22.80278,
+        "lng": 86.18545,
+        "img": "FEZITIKEJENIGUKI.jpg"
+    },
+    {
+        "city": "Jaipur",
+        "lat": 26.91962,
+        "lng": 75.78781,
+        "img": "ZEHAGUJOTAVACABO.jpg"
+    },
+    {
+        "city": "Jabalpur",
+        "lat": 23.16697,
+        "lng": 79.95006,
+        "img": "NABAXOXUMENOHUXE.jpg"
+    },
+    {
+        "city": "Indore",
+        "lat": 22.71792,
+        "lng": 75.8333,
+        "img": "CIQOZELENIJAZOYI.jpg"
+    },
+    {
+        "city": "Hyderabad",
+        "lat": 17.38405,
+        "lng": 78.45636,
+        "img": "WENATATUCAYODEMI.jpg"
+    },
+    {
+        "city": "Hubli",
+        "lat": 15.34776,
+        "lng": 75.13378,
+        "img": "GUNICOWODEPUWUMA.jpg"
+    },
+    {
+        "city": "Haora",
+        "lat": 22.57688,
+        "lng": 88.31857,
+        "img": "QUNEFATETUQOTAVE.jpg"
+    },
+    {
+        "city": "Gwalior",
+        "lat": 26.22983,
+        "lng": 78.17337,
+        "img": "RAWETUKUGINICEGE.jpg"
+    },
+    {
+        "city": "Guntur",
+        "lat": 16.29974,
+        "lng": 80.45729,
+        "img": "FOZABOHENONAYIYE.jpg"
+    },
+    {
+        "city": "Gorakhpur",
+        "lat": 29.44768,
+        "lng": 75.67206,
+        "img": "FEQUQIXICECEMOTE.jpg"
+    },
+    {
+        "city": "Gorakhpur",
+        "lat": 26.76628,
+        "lng": 83.36889,
+        "img": "GABAWOVURAQOPUBU.jpg"
+    },
+    {
+        "city": "Ghaziabad",
+        "lat": 28.66535,
+        "lng": 77.43915,
+        "img": "GIFUYUJAKEXEMESI.jpg"
+    },
+    {
+        "city": "Guwahati",
+        "lat": 26.1844,
+        "lng": 91.7458,
+        "img": "NEQIRUWIKAZAQAWI.jpg"
+    },
+    {
+        "city": "Faridabad",
+        "lat": 28.41124,
+        "lng": 77.31316,
+        "img": "POCUNAMIHAHECESI.jpg"
+    },
+    {
+        "city": "Durgapur",
+        "lat": 23.51583,
+        "lng": 87.30801,
+        "img": "MOKOQUGADULILUGA.jpg"
+    },
+    {
+        "city": "Dombivli",
+        "lat": 19.21667,
+        "lng": 73.08333,
+        "img": "VIXIQEHUHEWINICO.jpg"
+    },
+    {
+        "city": "Delhi",
+        "lat": 28.65195,
+        "lng": 77.23149,
+        "img": "WOQUFUMAQOJUKEVI.jpg"
+    },
+    {
+        "city": "Dehra Dun",
+        "lat": 30.32443,
+        "lng": 78.03392,
+        "img": "QOTIQOLUMIDUJOJU.jpg"
+    },
+    {
+        "city": "Cuttack",
+        "lat": 20.46497,
+        "lng": 85.87927,
+        "img": "WIGUPIRAJADOMIHI.jpg"
+    },
+    {
+        "city": "Coimbatore",
+        "lat": 11.00555,
+        "lng": 76.96612,
+        "img": "RIWAXORAQECIBUPI.jpg"
+    },
+    {
+        "city": "Cochin",
+        "lat": 9.93988,
+        "lng": 76.26022,
+        "img": "FUKAZOHUHAXUFOBA.jpg"
+    },
+    {
+        "city": "Chandigarh",
+        "lat": 30.73629,
+        "lng": 76.7884,
+        "img": "YEQUSEWODEHEQORE.jpg"
+    },
+    {
+        "city": "Kolkata",
+        "lat": 22.56263,
+        "lng": 88.36304,
+        "img": "TEHOYITARAFIYABA.jpg"
+    },
+    {
+        "city": "Borivli",
+        "lat": 19.23496,
+        "lng": 72.85976,
+        "img": "GALOXITANOBUYUQE.jpg"
+    },
+    {
+        "city": "Mumbai",
+        "lat": 19.07283,
+        "lng": 72.88261,
+        "img": "YAJECOVOCIBAWUNI.jpg"
+    },
+    {
+        "city": "Bilimora",
+        "lat": 20.76957,
+        "lng": 72.96134,
+        "img": "MEPIPUTEMISOYODO.jpg"
+    },
+    {
+        "city": "Bikaner",
+        "lat": 28.01762,
+        "lng": 73.31495,
+        "img": "TIKIZIZOBOJEVETO.jpg"
+    },
+    {
+        "city": "Bhubaneshwar",
+        "lat": 20.27241,
+        "lng": 85.83385,
+        "img": "HUKIRAGIPIWIBUNA.jpg"
+    },
+    {
+        "city": "Bhopal",
+        "lat": 23.25469,
+        "lng": 77.40289,
+        "img": "CIPUWOKAKEZIVEZI.jpg"
+    },
+    {
+        "city": "Bhiwandi",
+        "lat": 19.30023,
+        "lng": 73.05881,
+        "img": "QINIFEXOSODIWOSI.jpg"
+    },
+    {
+        "city": "Bhilai",
+        "lat": 21.20919,
+        "lng": 81.4285,
+        "img": "MUKAKIPUXADEGOWA.jpg"
+    },
+    {
+        "city": "Bhayandar",
+        "lat": 19.30157,
+        "lng": 72.85107,
+        "img": "BOWEZIBIKEZEYIVU.jpg"
+    },
+    {
+        "city": "Bhavnagar",
+        "lat": 21.76287,
+        "lng": 72.15331,
+        "img": "KOTOSABIYEWEDOYA.jpg"
+    },
+    {
+        "city": "Bareilly",
+        "lat": 28.36678,
+        "lng": 79.43167,
+        "img": "NICEWILIYASALIFI.jpg"
+    },
+    {
+        "city": "Bengaluru",
+        "lat": 12.97194,
+        "lng": 77.59369,
+        "img": "MEQUNUQIQURORIMI.jpg"
+    },
+    {
+        "city": "Aurangabad",
+        "lat": 19.87757,
+        "lng": 75.34226,
+        "img": "TEDAHAZUMEFILIJI.jpg"
+    },
+    {
+        "city": "Asansol",
+        "lat": 23.68333,
+        "lng": 86.98333,
+        "img": "SIWIHOVAZOLEZUYI.jpg"
+    },
+    {
+        "city": "Amritsar",
+        "lat": 31.62234,
+        "lng": 74.87534,
+        "img": "XEFEWUWODOSANOCU.jpg"
+    },
+    {
+        "city": "Amravati",
+        "lat": 20.93333,
+        "lng": 77.75,
+        "img": "QOROCOBUREMOMIBE.jpg"
+    },
+    {
+        "city": "Allahabad",
+        "lat": 25.44478,
+        "lng": 81.84322,
+        "img": "WOYOFAQAMIQALIXU.jpg"
+    },
+    {
+        "city": "Aligarh",
+        "lat": 27.88145,
+        "lng": 78.07464,
+        "img": "KIBEKOTIPOYUFADO.jpg"
+    },
+    {
+        "city": "Ajmer",
+        "lat": 26.4521,
+        "lng": 74.63867,
+        "img": "SOSOKOLASEYOTIXI.jpg"
+    },
+    {
+        "city": "Ahmedabad",
+        "lat": 23.02579,
+        "lng": 72.58727,
+        "img": "WUHELUMANEZIXUMU.jpg"
+    },
+    {
+        "city": "Agra",
+        "lat": 27.18333,
+        "lng": 78.01667,
+        "img": "JOJUKORIHAPOMAVO.jpg"
+    },
+    {
+        "city": "Navi Mumbai",
+        "lat": 19.03681,
+        "lng": 73.01582,
+        "img": "XUBABEYOZESEKACI.jpg"
+    },
+    {
+        "city": "Shivaji Nagar",
+        "lat": 18.53017,
+        "lng": 73.85263,
+        "img": "QAREHUYEQUVIHOCE.jpg"
+    },
+    {
+        "city": "Rohini",
+        "lat": 28.74322,
+        "lng": 77.06778,
+        "img": "WIMUMATIFIHUPAJA.jpg"
+    },
+    {
+        "city": "Kirkuk",
+        "lat": 35.46806,
+        "lng": 44.39222,
+        "img": "DULIHAKEJONAJIWA.jpg"
+    },
+    {
+        "city": "Erbil",
+        "lat": 36.18333,
+        "lng": 44.01193,
+        "img": "SAFOVEYORAQAKIME.jpg"
+    },
+    {
+        "city": "Baghdad",
+        "lat": 33.34058,
+        "lng": 44.40088,
+        "img": "GIGEPAJAHOQEROWE.jpg"
+    },
+    {
+        "city": "As Sulaymaniyah",
+        "lat": 35.56496,
+        "lng": 45.4329,
+        "img": "PONOSEWERAJOPEBA.jpg"
+    },
+    {
+        "city": "Al Mawsil al Jadidah",
+        "lat": 36.33271,
+        "lng": 43.10555,
+        "img": "BOPACOVURACENEKO.jpg"
+    },
+    {
+        "city": "Mosul",
+        "lat": 36.335,
+        "lng": 43.11889,
+        "img": "POTITUROZADERAGU.jpg"
+    },
+    {
+        "city": "Basrah",
+        "lat": 30.50852,
+        "lng": 47.7804,
+        "img": "TOXOHECUVUCIVUHU.jpg"
+    },
+    {
+        "city": "Abu Ghurayb",
+        "lat": 33.30563,
+        "lng": 44.18477,
+        "img": "SUYEVOGIYUMOZOFU.jpg"
+    },
+    {
+        "city": "Al Basrah al Qadimah",
+        "lat": 30.50316,
+        "lng": 47.81507,
+        "img": "FUGUWIQALUZUMIWA.jpg"
+    },
+    {
+        "city": "Azadshahr",
+        "lat": 34.79049,
+        "lng": 48.57011,
+        "img": "TUTAVIYUYISUPAYI.jpg"
+    },
+    {
+        "city": "Kahriz",
+        "lat": 34.3838,
+        "lng": 47.0553,
+        "img": "JIXILAWEFIWEBELU.jpg"
+    },
+    {
+        "city": "Tehran",
+        "lat": 35.69439,
+        "lng": 51.42151,
+        "img": "GAQIKOWOREPAQISA.jpg"
+    },
+    {
+        "city": "Tabriz",
+        "lat": 38.08,
+        "lng": 46.2919,
+        "img": "MEPUVUSECAZEXEBE.jpg"
+    },
+    {
+        "city": "Shiraz",
+        "lat": 29.61031,
+        "lng": 52.53113,
+        "img": "SUWAYAPUPUZEHUDA.jpg"
+    },
+    {
+        "city": "Rasht",
+        "lat": 37.27611,
+        "lng": 49.58862,
+        "img": "XEPUCUHAWUYERUGI.jpg"
+    },
+    {
+        "city": "Qom",
+        "lat": 34.6401,
+        "lng": 50.8764,
+        "img": "WAFUSUQEJEKOJATI.jpg"
+    },
+    {
+        "city": "Orumiyeh",
+        "lat": 37.55274,
+        "lng": 45.07605,
+        "img": "SOTUWAKOBOFALALU.jpg"
+    },
+    {
+        "city": "Mashhad",
+        "lat": 36.31559,
+        "lng": 59.56796,
+        "img": "FUROCUMACULUGANU.jpg"
+    },
+    {
+        "city": "Kermanshah",
+        "lat": 34.31417,
+        "lng": 47.065,
+        "img": "COBOYETIREPEQOGI.jpg"
+    },
+    {
+        "city": "Kerman",
+        "lat": 30.28321,
+        "lng": 57.07879,
+        "img": "XAZAFEFUCIMEQOYU.jpg"
+    },
+    {
+        "city": "Karaj",
+        "lat": 35.83266,
+        "lng": 50.99155,
+        "img": "YANOMAPINACUJOQA.jpg"
+    },
+    {
+        "city": "Hamadan",
+        "lat": 34.79922,
+        "lng": 48.51456,
+        "img": "BUKEDUWUYUHIRIQE.jpg"
+    },
+    {
+        "city": "Arak",
+        "lat": 34.09493,
+        "lng": 49.69809,
+        "img": "HELILILAGOMIBAHE.jpg"
+    },
+    {
+        "city": "Ahvaz",
+        "lat": 31.31901,
+        "lng": 48.6842,
+        "img": "ZAGAXUWIPUZUZARA.jpg"
+    },
+    {
+        "city": "Isfahan",
+        "lat": 32.65246,
+        "lng": 51.67462,
+        "img": "SUCOPINECEFUCATU.jpg"
+    },
+    {
+        "city": "Zahedan",
+        "lat": 29.4963,
+        "lng": 60.8629,
+        "img": "QUFABOCECAGUYIYE.jpg"
+    },
+    {
+        "city": "Palermo",
+        "lat": 38.13205,
+        "lng": 13.33561,
+        "img": "QAWURUXUDUBULECO.jpg"
+    },
+    {
+        "city": "Turin",
+        "lat": 45.07049,
+        "lng": 7.68682,
+        "img": "YIHOGEVAJIHIXUYI.jpg"
+    },
+    {
+        "city": "Rome",
+        "lat": 41.89193,
+        "lng": 12.51133,
+        "img": "MUGOXAFEFIVIROZA.jpg"
+    },
+    {
+        "city": "Naples",
+        "lat": 40.85216,
+        "lng": 14.26811,
+        "img": "WEVAYIHUJASIKILA.jpg"
+    },
+    {
+        "city": "Milan",
+        "lat": 45.46427,
+        "lng": 9.18951,
+        "img": "NUBUPOZIFUWUNENA.jpg"
+    },
+    {
+        "city": "Genoa",
+        "lat": 44.40478,
+        "lng": 8.94439,
+        "img": "VAJAJIJUHOMECOCO.jpg"
+    },
+    {
+        "city": "New Kingston",
+        "lat": 18.00747,
+        "lng": -76.78319,
+        "img": "MADACELUBUWINEDI.jpg"
+    },
+    {
+        "city": "Kingston",
+        "lat": 17.99702,
+        "lng": -76.79358,
+        "img": "MIXELEXAJERIKEBA.jpg"
+    },
+    {
+        "city": "Zarqa",
+        "lat": 32.07275,
+        "lng": 36.08796,
+        "img": "TAXEXUKOJUNITEGO.jpg"
+    },
+    {
+        "city": "Amman",
+        "lat": 31.95522,
+        "lng": 35.94503,
+        "img": "CUXEJATUQIVULIDA.jpg"
+    },
+    {
+        "city": "Yono",
+        "lat": 35.88333,
+        "lng": 139.63333,
+        "img": "WUJADOTALODIPIWI.jpg"
+    },
+    {
+        "city": "Yokohama",
+        "lat": 35.43333,
+        "lng": 139.65,
+        "img": "HOTEJIZITUGAFALO.jpg"
+    },
+    {
+        "city": "Tokyo",
+        "lat": 35.6895,
+        "lng": 139.69171,
+        "img": "MOSUCASEKOJIGAJI.jpg"
+    },
+    {
+        "city": "Shizuoka",
+        "lat": 34.98333,
+        "lng": 138.38333,
+        "img": "TUJUQOQAYUXOMAMI.jpg"
+    },
+    {
+        "city": "Sakai",
+        "lat": 34.58333,
+        "lng": 135.46667,
+        "img": "DETILIZULENEHEGO.jpg"
+    },
+    {
+        "city": "Osaka",
+        "lat": 34.69374,
+        "lng": 135.50218,
+        "img": "GOJIGEPALONATUMI.jpg"
+    },
+    {
+        "city": "Okayama",
+        "lat": 34.65,
+        "lng": 133.93333,
+        "img": "VEREKIMITOGIQOVU.jpg"
+    },
+    {
+        "city": "Niigata",
+        "lat": 37.88637,
+        "lng": 139.00589,
+        "img": "PEZETAXAVAWIKEGU.jpg"
+    },
+    {
+        "city": "Nagoya",
+        "lat": 35.18147,
+        "lng": 136.90641,
+        "img": "JAKUPUTOJEXAYULA.jpg"
+    },
+    {
+        "city": "Kyoto",
+        "lat": 35.02107,
+        "lng": 135.75385,
+        "img": "VIXOCOFOYOKIWIVI.jpg"
+    },
+    {
+        "city": "Kumamoto",
+        "lat": 32.80589,
+        "lng": 130.69181,
+        "img": "ZAFONOZIQOBOQAVE.jpg"
+    },
+    {
+        "city": "Kobe",
+        "lat": 34.6913,
+        "lng": 135.183,
+        "img": "MOPAWIHAQOSOQULI.jpg"
+    },
+    {
+        "city": "Kitakyushu",
+        "lat": 33.85181,
+        "lng": 130.85034,
+        "img": "CUCEZUJODOVOJOHI.jpg"
+    },
+    {
+        "city": "Kawasaki",
+        "lat": 35.52056,
+        "lng": 139.71722,
+        "img": "CUHOCOZOLIJUFEHA.jpg"
+    },
+    {
+        "city": "Kagoshima",
+        "lat": 31.56667,
+        "lng": 130.55,
+        "img": "KOHIBEGADIFAWISE.jpg"
+    },
+    {
+        "city": "Hiroshima",
+        "lat": 34.4,
+        "lng": 132.45,
+        "img": "JEKIYAPATACEFUXE.jpg"
+    },
+    {
+        "city": "Hamamatsu",
+        "lat": 34.7,
+        "lng": 137.73333,
+        "img": "JUTITOKEBIBOHIJA.jpg"
+    },
+    {
+        "city": "Hachioji",
+        "lat": 35.65583,
+        "lng": 139.32389,
+        "img": "LAVONIKECANIVEJU.jpg"
+    },
+    {
+        "city": "Honcho",
+        "lat": 35.70129,
+        "lng": 139.98648,
+        "img": "VELOHOQACADILECO.jpg"
+    },
+    {
+        "city": "Fukuoka",
+        "lat": 33.6,
+        "lng": 130.41667,
+        "img": "WIJINEVUMEBOGOKE.jpg"
+    },
+    {
+        "city": "Sendai",
+        "lat": 38.26667,
+        "lng": 140.86667,
+        "img": "LUYIKUVILIWIPIZE.jpg"
+    },
+    {
+        "city": "Chiba",
+        "lat": 35.6,
+        "lng": 140.11667,
+        "img": "RIMIPADOSIJEJAPI.jpg"
+    },
+    {
+        "city": "Sapporo",
+        "lat": 43.06667,
+        "lng": 141.35,
+        "img": "KUHUTEQIBEBEKEHO.jpg"
+    },
+    {
+        "city": "Saitama",
+        "lat": 35.90807,
+        "lng": 139.65657,
+        "img": "RAYAWODUZEDOMEGE.jpg"
+    },
+    {
+        "city": "Nairobi",
+        "lat": -1.28333,
+        "lng": 36.81667,
+        "img": "REVUTEKILEMAFASI.jpg"
+    },
+    {
+        "city": "Mombasa",
+        "lat": -4.05466,
+        "lng": 39.66359,
+        "img": "KABOXOGIYUHIZEZI.jpg"
+    },
+    {
+        "city": "Bishkek",
+        "lat": 42.87,
+        "lng": 74.59,
+        "img": "HOFONUNETELUQOQE.jpg"
+    },
+    {
+        "city": "Phnom Penh",
+        "lat": 11.56245,
+        "lng": 104.91601,
+        "img": "CAYUHEDIWOZIXIRA.jpg"
+    },
+    {
+        "city": "Takeo",
+        "lat": 10.99081,
+        "lng": 104.78498,
+        "img": "WOVESENERIDODUJE.jpg"
+    },
+    {
+        "city": "Pyongyang",
+        "lat": 39.03385,
+        "lng": 125.75432,
+        "img": "VORUJOZOQUQOGISO.jpg"
+    },
+    {
+        "city": "Hamhung",
+        "lat": 39.91833,
+        "lng": 127.53639,
+        "img": "JEDOTEQOYECEVEJI.jpg"
+    },
+    {
+        "city": "Ulsan",
+        "lat": 35.53722,
+        "lng": 129.31667,
+        "img": "CICOVOREXEFARATO.jpg"
+    },
+    {
+        "city": "Daejeon",
+        "lat": 36.34913,
+        "lng": 127.38493,
+        "img": "DIGADUMIQIYUWUNO.jpg"
+    },
+    {
+        "city": "Daegu",
+        "lat": 35.87028,
+        "lng": 128.59111,
+        "img": "BAWABIFAPEZIHOYA.jpg"
+    },
+    {
+        "city": "Suwon",
+        "lat": 37.29111,
+        "lng": 127.00889,
+        "img": "ZUGAZENUYURUCARA.jpg"
+    },
+    {
+        "city": "Seoul",
+        "lat": 37.566,
+        "lng": 126.9784,
+        "img": "ZOZODINUTAGUWOSU.jpg"
+    },
+    {
+        "city": "Busan",
+        "lat": 35.10168,
+        "lng": 129.03004,
+        "img": "KUSATUMURAYIBAHE.jpg"
+    },
+    {
+        "city": "Bucheon",
+        "lat": 37.49889,
+        "lng": 126.78306,
+        "img": "SIDOQIJASULUCOQO.jpg"
+    },
+    {
+        "city": "Pohang",
+        "lat": 36.02917,
+        "lng": 129.36481,
+        "img": "CUZABUPEVAGORILO.jpg"
+    },
+    {
+        "city": "Gwangju",
+        "lat": 35.15472,
+        "lng": 126.91556,
+        "img": "TENEHECOREPIVOJI.jpg"
+    },
+    {
+        "city": "Goyang",
+        "lat": 37.65639,
+        "lng": 126.835,
+        "img": "VESAQETOHOFUCURI.jpg"
+    },
+    {
+        "city": "Incheon",
+        "lat": 37.45646,
+        "lng": 126.70515,
+        "img": "BUYOXADAMUSESEYA.jpg"
+    },
+    {
+        "city": "Jeonju",
+        "lat": 35.82194,
+        "lng": 127.14889,
+        "img": "WEGEJOVIDIBAFURI.jpg"
+    },
+    {
+        "city": "Cheongju",
+        "lat": 36.63722,
+        "lng": 127.48972,
+        "img": "HEQEZANODUGITEWI.jpg"
+    },
+    {
+        "city": "Changwon",
+        "lat": 35.22806,
+        "lng": 128.68111,
+        "img": "NEQATIQIREBETOSE.jpg"
+    },
+    {
+        "city": "Anyang",
+        "lat": 37.3925,
+        "lng": 126.92694,
+        "img": "KOYAKAXUQEBAKIMI.jpg"
+    },
+    {
+        "city": "Ansan",
+        "lat": 37.32361,
+        "lng": 126.82194,
+        "img": "MUJUFIHEQEJAWOTU.jpg"
+    },
+    {
+        "city": "Seongnam",
+        "lat": 37.43861,
+        "lng": 127.13778,
+        "img": "QADAQEJUXAPUWAWE.jpg"
+    },
+    {
+        "city": "Al Ahmadi",
+        "lat": 29.07694,
+        "lng": 48.08389,
+        "img": "NAXAVUCACAHACOWA.jpg"
+    },
+    {
+        "city": "Almaty",
+        "lat": 43.25667,
+        "lng": 76.92861,
+        "img": "PIGAKICITUZIXOTE.jpg"
+    },
+    {
+        "city": "Beirut",
+        "lat": 33.89332,
+        "lng": 35.50157,
+        "img": "SOVAGEHILOFIZAXE.jpg"
+    },
+    {
+        "city": "Colombo",
+        "lat": 6.93548,
+        "lng": 79.84868,
+        "img": "DEKAMEWOTAFOQEZI.jpg"
+    },
+    {
+        "city": "Monrovia",
+        "lat": 6.30054,
+        "lng": -10.7969,
+        "img": "KUXUVECIYUWUCIHU.jpg"
+    },
+    {
+        "city": "Vilnius",
+        "lat": 54.68916,
+        "lng": 25.2798,
+        "img": "VEDACIZIXAXAVUMI.jpg"
+    },
+    {
+        "city": "Riga",
+        "lat": 56.946,
+        "lng": 24.10589,
+        "img": "VOMUZUWOREHIDOTI.jpg"
+    },
+    {
+        "city": "Benghazi",
+        "lat": 32.11486,
+        "lng": 20.06859,
+        "img": "SASOBOXICUGEKAYI.jpg"
+    },
+    {
+        "city": "Tripoli",
+        "lat": 32.88743,
+        "lng": 13.18733,
+        "img": "XIQOWAKAKOJUFEVU.jpg"
+    },
+    {
+        "city": "Tangier",
+        "lat": 35.76727,
+        "lng": -5.79975,
+        "img": "VOPEXOZENOMECAQA.jpg"
+    },
+    {
+        "city": "Sale",
+        "lat": 34.0531,
+        "lng": -6.79846,
+        "img": "TAKEQOVIKOYEQOQA.jpg"
+    },
+    {
+        "city": "Rabat",
+        "lat": 34.01325,
+        "lng": -6.83255,
+        "img": "WIBORAYONERERICO.jpg"
+    },
+    {
+        "city": "Meknes",
+        "lat": 33.89352,
+        "lng": -5.54727,
+        "img": "HUCULOKIFOLATUQA.jpg"
+    },
+    {
+        "city": "Marrakesh",
+        "lat": 31.63416,
+        "lng": -7.99994,
+        "img": "HUJEVISUGOWAHIJO.jpg"
+    },
+    {
+        "city": "Fes",
+        "lat": 34.03313,
+        "lng": -5.00028,
+        "img": "NUBAMUTIZUFODOHI.jpg"
+    },
+    {
+        "city": "Casablanca",
+        "lat": 33.58831,
+        "lng": -7.61138,
+        "img": "QESEHOGOCEGUGURE.jpg"
+    },
+    {
+        "city": "Agadir",
+        "lat": 30.42018,
+        "lng": -9.59815,
+        "img": "VIDAREDAQECEKEYI.jpg"
+    },
+    {
+        "city": "Chisinau",
+        "lat": 47.00556,
+        "lng": 28.8575,
+        "img": "SUVUJATALIZEKOJA.jpg"
+    },
+    {
+        "city": "Antananarivo",
+        "lat": -18.91368,
+        "lng": 47.53613,
+        "img": "ZAJEHIKAHUTOROSA.jpg"
+    },
+    {
+        "city": "Bamako",
+        "lat": 12.65,
+        "lng": -8,
+        "img": "BOCOYIMISIYIFEBI.jpg"
+    },
+    {
+        "city": "Yangon",
+        "lat": 16.80528,
+        "lng": 96.15611,
+        "img": "GELAZENUYACUMUXA.jpg"
+    },
+    {
+        "city": "Mandalay",
+        "lat": 21.97473,
+        "lng": 96.08359,
+        "img": "LUGIWEFOKIWURAYI.jpg"
+    },
+    {
+        "city": "Nay Pyi Taw",
+        "lat": 19.745,
+        "lng": 96.12972,
+        "img": "DAVAREJEPIFOQOBI.jpg"
+    },
+    {
+        "city": "Ulan Bator",
+        "lat": 47.90771,
+        "lng": 106.88324,
+        "img": "GAKEKOTAPONULIQU.jpg"
+    },
+    {
+        "city": "Macau",
+        "lat": 22.20056,
+        "lng": 113.54611,
+        "img": "QIRAWIQOBUDUVAMI.jpg"
+    },
+    {
+        "city": "Nouakchott",
+        "lat": 18.08581,
+        "lng": -15.9785,
+        "img": "KONIDAXEQICAWERO.jpg"
+    },
+    {
+        "city": "Lilongwe",
+        "lat": -13.96692,
+        "lng": 33.78725,
+        "img": "ZEDIQUJUGOBOQEGO.jpg"
+    },
+    {
+        "city": "Blantyre",
+        "lat": -15.78499,
+        "lng": 35.00854,
+        "img": "XADUFUGICIYAYINA.jpg"
+    },
+    {
+        "city": "Tuxtla",
+        "lat": 16.75973,
+        "lng": -93.11308,
+        "img": "KOZAFIPAPIHAXUWU.jpg"
+    },
+    {
+        "city": "Tlalnepantla",
+        "lat": 19.54005,
+        "lng": -99.19538,
+        "img": "HAHUYIDOXISEJUVO.jpg"
+    },
+    {
+        "city": "Chimalhuacan",
+        "lat": 19.42155,
+        "lng": -98.95038,
+        "img": "BELIJUJEQUROHUZE.jpg"
+    },
+    {
+        "city": "Reynosa",
+        "lat": 26.08061,
+        "lng": -98.28835,
+        "img": "FEVEHOYEXEXESAQU.jpg"
+    },
+    {
+        "city": "Puebla",
+        "lat": 19.03793,
+        "lng": -98.20346,
+        "img": "RIPELADOPUDIVEFI.jpg"
+    },
+    {
+        "city": "Naucalpan",
+        "lat": 19.47851,
+        "lng": -99.23963,
+        "img": "PEJIXEHORESIWOLI.jpg"
+    },
+    {
+        "city": "Merida",
+        "lat": 20.97537,
+        "lng": -89.61696,
+        "img": "TAMIQEPOBANAWEWA.jpg"
+    },
+    {
+        "city": "Ecatepec",
+        "lat": 19.60492,
+        "lng": -99.06064,
+        "img": "XINUYOQAPEBIXOJA.jpg"
+    },
+    {
+        "city": "Nezahualcoyotl",
+        "lat": 19.40061,
+        "lng": -99.01483,
+        "img": "FOCIPAJOQUDEKUJA.jpg"
+    },
+    {
+        "city": "Mexico City",
+        "lat": 19.42847,
+        "lng": -99.12766,
+        "img": "MEZUFOQAZAPARINA.jpg"
+    },
+    {
+        "city": "Cancun",
+        "lat": 21.17429,
+        "lng": -86.84656,
+        "img": "FEHOJUCIRIGATIQU.jpg"
+    },
+    {
+        "city": "Acapulco",
+        "lat": 16.84942,
+        "lng": -99.90891,
+        "img": "WEXOBIRIKUTUDOFA.jpg"
+    },
+    {
+        "city": "Zapopan",
+        "lat": 20.72356,
+        "lng": -103.38479,
+        "img": "KIZORIQAXAROCUXE.jpg"
+    },
+    {
+        "city": "Torreon",
+        "lat": 25.54389,
+        "lng": -103.41898,
+        "img": "QIWOQOCIVEZUJOWU.jpg"
+    },
+    {
+        "city": "Tlaquepaque",
+        "lat": 20.64091,
+        "lng": -103.29327,
+        "img": "ROZODABESOTAXURO.jpg"
+    },
+    {
+        "city": "Tijuana",
+        "lat": 32.5027,
+        "lng": -117.00371,
+        "img": "JETEQOHELIPABATA.jpg"
+    },
+    {
+        "city": "San Luis Potosi",
+        "lat": 22.14982,
+        "lng": -100.97916,
+        "img": "FODAGAGAZEKUJUWI.jpg"
+    },
+    {
+        "city": "Saltillo",
+        "lat": 25.42321,
+        "lng": -101.0053,
+        "img": "VOKUZAHIGUKAPOQU.jpg"
+    },
+    {
+        "city": "Santiago de Queretaro",
+        "lat": 20.58806,
+        "lng": -100.38806,
+        "img": "WAPIPALAMEMUPAPU.jpg"
+    },
+    {
+        "city": "Morelia",
+        "lat": 19.70078,
+        "lng": -101.18443,
+        "img": "ZIVOWOKOWIWADEGO.jpg"
+    },
+    {
+        "city": "Monterrey",
+        "lat": 25.67507,
+        "lng": -100.31847,
+        "img": "QUQAKOWOGEWOKOYI.jpg"
+    },
+    {
+        "city": "Mexicali",
+        "lat": 32.62781,
+        "lng": -115.45446,
+        "img": "ZODIMOYAFOGEXUBA.jpg"
+    },
+    {
+        "city": "Leon",
+        "lat": 21.12908,
+        "lng": -101.67374,
+        "img": "GONUYELAZAXAJEZE.jpg"
+    },
+    {
+        "city": "Hermosillo",
+        "lat": 29.1026,
+        "lng": -110.97732,
+        "img": "WIGOYECAPAGETIHI.jpg"
+    },
+    {
+        "city": "Guadalupe",
+        "lat": 25.67678,
+        "lng": -100.25646,
+        "img": "XEJUSODOKILEROPO.jpg"
+    },
+    {
+        "city": "Guadalajara",
+        "lat": 20.66682,
+        "lng": -103.39182,
+        "img": "SEDUWUSIPEXIHENU.jpg"
+    },
+    {
+        "city": "Durango",
+        "lat": 24.02032,
+        "lng": -104.65756,
+        "img": "TENEPACOHUWIJAGU.jpg"
+    },
+    {
+        "city": "Culiacan",
+        "lat": 24.79032,
+        "lng": -107.38782,
+        "img": "SEBUFUCACEXEBIRE.jpg"
+    },
+    {
+        "city": "Juarez",
+        "lat": 31.72024,
+        "lng": -106.46084,
+        "img": "TEKINUPAJISIFEFU.jpg"
+    },
+    {
+        "city": "Chihuahua",
+        "lat": 28.63528,
+        "lng": -106.08889,
+        "img": "WODUSIBAXECIFICA.jpg"
+    },
+    {
+        "city": "Aguascalientes",
+        "lat": 21.88234,
+        "lng": -102.28259,
+        "img": "MUYUHUKELUGIQUJU.jpg"
+    },
+    {
+        "city": "Johor Bahru",
+        "lat": 1.4655,
+        "lng": 103.7578,
+        "img": "FIWUJIMULAMODIKO.jpg"
+    },
+    {
+        "city": "Klang",
+        "lat": 3.03667,
+        "lng": 101.44333,
+        "img": "HITOXONIYAZIRATI.jpg"
+    },
+    {
+        "city": "Ipoh",
+        "lat": 4.5841,
+        "lng": 101.0829,
+        "img": "RAMIKOPAWAQICOXI.jpg"
+    },
+    {
+        "city": "Petaling Jaya",
+        "lat": 3.10726,
+        "lng": 101.60671,
+        "img": "FOHIBUPEXANULAWA.jpg"
+    },
+    {
+        "city": "Kuala Lumpur",
+        "lat": 3.1412,
+        "lng": 101.68653,
+        "img": "DEHACENULUZUKOCE.jpg"
+    },
+    {
+        "city": "Kuching",
+        "lat": 1.55,
+        "lng": 110.33333,
+        "img": "NUKIFIXEROMAYANE.jpg"
+    },
+    {
+        "city": "Kota Bharu",
+        "lat": 6.12361,
+        "lng": 102.24333,
+        "img": "FOYOBATIXICUFUJI.jpg"
+    },
+    {
+        "city": "Subang Jaya",
+        "lat": 3.04384,
+        "lng": 101.58062,
+        "img": "JETOCOYOXUVARAVI.jpg"
+    },
+    {
+        "city": "Matola",
+        "lat": -25.96222,
+        "lng": 32.45889,
+        "img": "TIYEXUZOWAMEBUZI.jpg"
+    },
+    {
+        "city": "Maputo",
+        "lat": -25.96553,
+        "lng": 32.58322,
+        "img": "QOBABAWUWOHONIYI.jpg"
+    },
+    {
+        "city": "Beira",
+        "lat": -19.84361,
+        "lng": 34.83889,
+        "img": "FEDANAYIVEHASAJA.jpg"
+    },
+    {
+        "city": "Niamey",
+        "lat": 13.51366,
+        "lng": 2.1098,
+        "img": "BUZAWICIFESOCIXE.jpg"
+    },
+    {
+        "city": "Zaria",
+        "lat": 11.11128,
+        "lng": 7.7227,
+        "img": "KINOYOXUYUZEQEZO.jpg"
+    },
+    {
+        "city": "Warri",
+        "lat": 5.51737,
+        "lng": 5.75006,
+        "img": "NUPOMUFELECEDIBE.jpg"
+    },
+    {
+        "city": "Sokoto",
+        "lat": 13.06269,
+        "lng": 5.24322,
+        "img": "COPODACEBUJOVEVU.jpg"
+    },
+    {
+        "city": "Port Harcourt",
+        "lat": 4.77742,
+        "lng": 7.0134,
+        "img": "GIWIHESANEQUFIZO.jpg"
+    },
+    {
+        "city": "Oyo",
+        "lat": 7.85257,
+        "lng": 3.93125,
+        "img": "CADIFAYAQOBUTERE.jpg"
+    },
+    {
+        "city": "Onitsha",
+        "lat": 6.14978,
+        "lng": 6.78569,
+        "img": "ZEDUPOWATEREPUBA.jpg"
+    },
+    {
+        "city": "Maiduguri",
+        "lat": 11.84692,
+        "lng": 13.15712,
+        "img": "BUMELOPIBELOTIDO.jpg"
+    },
+    {
+        "city": "Lagos",
+        "lat": 6.45407,
+        "lng": 3.39467,
+        "img": "ZULAFAJURIXIQUXO.jpg"
+    },
+    {
+        "city": "Kano",
+        "lat": 12.00012,
+        "lng": 8.51672,
+        "img": "QENOWIMOZATEKOFU.jpg"
+    },
+    {
+        "city": "Kaduna",
+        "lat": 10.52641,
+        "lng": 7.43879,
+        "img": "XUXEWUCAFEFUJUJE.jpg"
+    },
+    {
+        "city": "Jos",
+        "lat": 9.92849,
+        "lng": 8.89212,
+        "img": "QUJAFIHAXOKAXILU.jpg"
+    },
+    {
+        "city": "Ilorin",
+        "lat": 8.49664,
+        "lng": 4.54214,
+        "img": "XOLIDAKOPODEDUXU.jpg"
+    },
+    {
+        "city": "Ibadan",
+        "lat": 7.37756,
+        "lng": 3.90591,
+        "img": "GAGEHAMAKALEKEVI.jpg"
+    },
+    {
+        "city": "Enugu",
+        "lat": 6.44132,
+        "lng": 7.49883,
+        "img": "NEKUMUFOCOQAPIBA.jpg"
+    },
+    {
+        "city": "Ikorodu",
+        "lat": 6.60086,
+        "lng": 3.48818,
+        "img": "NIQOXESOQANEXADI.jpg"
+    },
+    {
+        "city": "Benin City",
+        "lat": 6.33815,
+        "lng": 5.62575,
+        "img": "FADEMUVARUCAWEDO.jpg"
+    },
+    {
+        "city": "Abuja",
+        "lat": 9.05785,
+        "lng": 7.49508,
+        "img": "VOQEKABALUFOKAXO.jpg"
+    },
+    {
+        "city": "Abeokuta",
+        "lat": 7.15571,
+        "lng": 3.34509,
+        "img": "VOGIWEYIQOPIKEPO.jpg"
+    },
+    {
+        "city": "Aba",
+        "lat": 5.10658,
+        "lng": 7.36667,
+        "img": "XOCUSOPAJUYOMIMO.jpg"
+    },
+    {
+        "city": "Managua",
+        "lat": 12.13282,
+        "lng": -86.2504,
+        "img": "BETIREBIYECIZONU.jpg"
+    },
+    {
+        "city": "Rotterdam",
+        "lat": 51.9225,
+        "lng": 4.47917,
+        "img": "CIYOCONESITEDAXE.jpg"
+    },
+    {
+        "city": "Amsterdam",
+        "lat": 52.37403,
+        "lng": 4.88969,
+        "img": "ROVUSELUPUWOZELA.jpg"
+    },
+    {
+        "city": "Oslo",
+        "lat": 59.91273,
+        "lng": 10.74609,
+        "img": "KAPAHANIXIBICOXU.jpg"
+    },
+    {
+        "city": "Kathmandu",
+        "lat": 27.70169,
+        "lng": 85.3206,
+        "img": "QAGAROCEMEPOHINI.jpg"
+    },
+    {
+        "city": "Muscat",
+        "lat": 23.58413,
+        "lng": 58.40778,
+        "img": "XIJALAZAFUVOKEFU.jpg"
+    },
+    {
+        "city": "Trujillo",
+        "lat": -8.11599,
+        "lng": -79.02998,
+        "img": "MODENUKOPEJANIQO.jpg"
+    },
+    {
+        "city": "Chiclayo",
+        "lat": -6.77137,
+        "lng": -79.84088,
+        "img": "KUVAZIJIKASUREVU.jpg"
+    },
+    {
+        "city": "Lima",
+        "lat": -12.04318,
+        "lng": -77.02824,
+        "img": "BIROVUROZUFEDAZE.jpg"
+    },
+    {
+        "city": "Callao",
+        "lat": -12.05659,
+        "lng": -77.11814,
+        "img": "QAZUQATAMOTAVUWE.jpg"
+    },
+    {
+        "city": "Arequipa",
+        "lat": -16.39889,
+        "lng": -71.535,
+        "img": "BAHUHOGUSIQIJOYI.jpg"
+    },
+    {
+        "city": "Taguig",
+        "lat": 14.5243,
+        "lng": 121.0792,
+        "img": "XIKUKIZIDIHUKIMA.jpg"
+    },
+    {
+        "city": "Quezon City",
+        "lat": 14.6488,
+        "lng": 121.0509,
+        "img": "JEZEPOLINOCUZUVA.jpg"
+    },
+    {
+        "city": "Manila",
+        "lat": 14.6042,
+        "lng": 120.9822,
+        "img": "VUPIVOXACUDAMALA.jpg"
+    },
+    {
+        "city": "Makati City",
+        "lat": 14.55027,
+        "lng": 121.03269,
+        "img": "RESOLOTUPOHIKAPI.jpg"
+    },
+    {
+        "city": "Las Pinas",
+        "lat": 14.45056,
+        "lng": 120.98278,
+        "img": "HAYACOJEJIMIRAZI.jpg"
+    },
+    {
+        "city": "General Santos",
+        "lat": 6.11278,
+        "lng": 125.17167,
+        "img": "JUYOJONALEKERORO.jpg"
+    },
+    {
+        "city": "Davao",
+        "lat": 7.07306,
+        "lng": 125.61278,
+        "img": "XAZUGEKAPISOMIBA.jpg"
+    },
+    {
+        "city": "Cebu City",
+        "lat": 10.31672,
+        "lng": 123.89071,
+        "img": "BUKIWIKINUTOXEME.jpg"
+    },
+    {
+        "city": "Caloocan City",
+        "lat": 14.64953,
+        "lng": 120.96788,
+        "img": "SOQODIRAHESIJADI.jpg"
+    },
+    {
+        "city": "Budta",
+        "lat": 7.20417,
+        "lng": 124.43972,
+        "img": "GEKEJODUGOWAREHI.jpg"
+    },
+    {
+        "city": "Antipolo",
+        "lat": 14.62578,
+        "lng": 121.12251,
+        "img": "XORULISIKIJOLOJO.jpg"
+    },
+    {
+        "city": "Malingao",
+        "lat": 7.16083,
+        "lng": 124.475,
+        "img": "HIYIREMESOCUHOYU.jpg"
+    },
+    {
+        "city": "Pasig City",
+        "lat": 14.58691,
+        "lng": 121.0614,
+        "img": "QANIZITAYEWOYUBO.jpg"
+    },
+    {
+        "city": "Sargodha",
+        "lat": 32.08586,
+        "lng": 72.67418,
+        "img": "LOCUSAPAWAVEKATO.jpg"
+    },
+    {
+        "city": "Rawalpindi",
+        "lat": 33.59733,
+        "lng": 73.0479,
+        "img": "YADADUBEJOROVUYI.jpg"
+    },
+    {
+        "city": "Rahim Yar Khan",
+        "lat": 28.41987,
+        "lng": 70.30345,
+        "img": "TAZUHIPUKEPAGIQI.jpg"
+    },
+    {
+        "city": "Quetta",
+        "lat": 30.18414,
+        "lng": 67.00141,
+        "img": "MANIWUDICOHEHIRA.jpg"
+    },
+    {
+        "city": "Peshawar",
+        "lat": 34.008,
+        "lng": 71.57849,
+        "img": "HEJAMICOMIVOVAWE.jpg"
+    },
+    {
+        "city": "Muzaffarabad",
+        "lat": 34.37002,
+        "lng": 73.47082,
+        "img": "GAXEYAVAZEMOZORA.jpg"
+    },
+    {
+        "city": "Multan",
+        "lat": 30.19679,
+        "lng": 71.47824,
+        "img": "MOVASUBIJIMAKUXE.jpg"
+    },
+    {
+        "city": "Lahore",
+        "lat": 31.558,
+        "lng": 74.35071,
+        "img": "PIJERAWUHEMESUNE.jpg"
+    },
+    {
+        "city": "Kotli",
+        "lat": 33.51836,
+        "lng": 73.9022,
+        "img": "ZADABAYAFATENATE.jpg"
+    },
+    {
+        "city": "Karachi",
+        "lat": 24.8608,
+        "lng": 67.0104,
+        "img": "BERURUHATAJEBABU.jpg"
+    },
+    {
+        "city": "Islamabad",
+        "lat": 33.72148,
+        "lng": 73.04329,
+        "img": "LUTEBEBEFIBUMUPI.jpg"
+    },
+    {
+        "city": "Hyderabad",
+        "lat": 25.39242,
+        "lng": 68.37366,
+        "img": "XADIXOKIMEMALUNE.jpg"
+    },
+    {
+        "city": "Gujranwala",
+        "lat": 32.15567,
+        "lng": 74.18705,
+        "img": "QACOYIDUWEYEBACE.jpg"
+    },
+    {
+        "city": "Faisalabad",
+        "lat": 31.41554,
+        "lng": 73.08969,
+        "img": "XAKUVUWIYEYOJIDO.jpg"
+    },
+    {
+        "city": "Battagram",
+        "lat": 34.67719,
+        "lng": 73.02329,
+        "img": "TADUDIHEXOSUWOSI.jpg"
+    },
+    {
+        "city": "Bahawalpur",
+        "lat": 29.39779,
+        "lng": 71.6752,
+        "img": "KUWIHACOWINIPIDO.jpg"
+    },
+    {
+        "city": "Warsaw",
+        "lat": 52.22977,
+        "lng": 21.01178,
+        "img": "TENAFEFAJIJABAPE.jpg"
+    },
+    {
+        "city": "Wroclaw",
+        "lat": 51.1,
+        "lng": 17.03333,
+        "img": "CIDOQAZUJISADIYI.jpg"
+    },
+    {
+        "city": "Poznan",
+        "lat": 52.40692,
+        "lng": 16.92993,
+        "img": "FUBEMAXIXAJIJUKU.jpg"
+    },
+    {
+        "city": "Lodz",
+        "lat": 51.77058,
+        "lng": 19.47395,
+        "img": "TEGIXUFOMOMIKIXI.jpg"
+    },
+    {
+        "city": "Krakow",
+        "lat": 50.06143,
+        "lng": 19.93658,
+        "img": "PIMORESITUBUNEHE.jpg"
+    },
+    {
+        "city": "Lisbon",
+        "lat": 38.71667,
+        "lng": -9.13333,
+        "img": "GECECIJOMIHIMANO.jpg"
+    },
+    {
+        "city": "Asuncion",
+        "lat": -25.28646,
+        "lng": -57.647,
+        "img": "SASEJANUNULAMOGU.jpg"
+    },
+    {
+        "city": "Bucharest",
+        "lat": 44.43225,
+        "lng": 26.10626,
+        "img": "MULETATUGULORUBU.jpg"
+    },
+    {
+        "city": "Belgrade",
+        "lat": 44.80401,
+        "lng": 20.46513,
+        "img": "XUWOJAPOJOXOQADO.jpg"
+    },
+    {
+        "city": "Yaroslavl",
+        "lat": 57.62987,
+        "lng": 39.87368,
+        "img": "TEFIMAQODIZAXAFE.jpg"
+    },
+    {
+        "city": "Voronezh",
+        "lat": 51.67204,
+        "lng": 39.1843,
+        "img": "LAROMUNODECATAWA.jpg"
+    },
+    {
+        "city": "Volgograd",
+        "lat": 48.71939,
+        "lng": 44.50183,
+        "img": "DEREVELIFEDANIMA.jpg"
+    },
+    {
+        "city": "Ulyanovsk",
+        "lat": 54.32824,
+        "lng": 48.38657,
+        "img": "XEJAKUNOGEXELIDU.jpg"
+    },
+    {
+        "city": "Ufa",
+        "lat": 54.74306,
+        "lng": 55.96779,
+        "img": "ZEWEGOFAQELUFAVA.jpg"
+    },
+    {
+        "city": "Tolyatti",
+        "lat": 53.5303,
+        "lng": 49.3461,
+        "img": "XEQEQIBAJAVACAGI.jpg"
+    },
+    {
+        "city": "Saratov",
+        "lat": 51.54056,
+        "lng": 46.00861,
+        "img": "XUQOROCESOPUCETU.jpg"
+    },
+    {
+        "city": "Saint Petersburg",
+        "lat": 59.93863,
+        "lng": 30.31413,
+        "img": "JIBENAFOFIJESEKA.jpg"
+    },
+    {
+        "city": "Samara",
+        "lat": 53.20007,
+        "lng": 50.15,
+        "img": "DISUGUPEHEFAPIMA.jpg"
+    },
+    {
+        "city": "Ryazan",
+        "lat": 54.6269,
+        "lng": 39.6916,
+        "img": "TUVAMETIBAZAKIJE.jpg"
+    },
+    {
+        "city": "Rostov-na-Donu",
+        "lat": 47.23135,
+        "lng": 39.72328,
+        "img": "QEFODEBOXEBOBIVO.jpg"
+    },
+    {
+        "city": "Perm",
+        "lat": 58.01046,
+        "lng": 56.25017,
+        "img": "ZILOYUMIZAMIYODU.jpg"
+    },
+    {
+        "city": "Penza",
+        "lat": 53.20066,
+        "lng": 45.00464,
+        "img": "JIVEFEMIKOQEFAZE.jpg"
+    },
+    {
+        "city": "Orenburg",
+        "lat": 51.7727,
+        "lng": 55.0988,
+        "img": "SEVAJIZILUFASOSI.jpg"
+    },
+    {
+        "city": "Nizhny Novgorod",
+        "lat": 56.32867,
+        "lng": 44.00205,
+        "img": "TOMACEWELIXEDOFI.jpg"
+    },
+    {
+        "city": "Naberezhnyye Chelny",
+        "lat": 55.72545,
+        "lng": 52.41122,
+        "img": "CEKIWUDUSIDODOYA.jpg"
+    },
+    {
+        "city": "Moscow",
+        "lat": 55.75222,
+        "lng": 37.61556,
+        "img": "FOKIBOXURAGOXAME.jpg"
+    },
+    {
+        "city": "Lipetsk",
+        "lat": 52.60311,
+        "lng": 39.57076,
+        "img": "PICIXOYUTODECEKA.jpg"
+    },
+    {
+        "city": "Krasnodar",
+        "lat": 45.04484,
+        "lng": 38.97603,
+        "img": "SEDORIYECULAMAXU.jpg"
+    },
+    {
+        "city": "Kazan",
+        "lat": 55.78874,
+        "lng": 49.12214,
+        "img": "XATITAFEVAHIDIFE.jpg"
+    },
+    {
+        "city": "Izhevsk",
+        "lat": 56.84976,
+        "lng": 53.20448,
+        "img": "ZUDEJALAJAKOKIJU.jpg"
+    },
+    {
+        "city": "Astrakhan",
+        "lat": 46.34968,
+        "lng": 48.04076,
+        "img": "JUCUFOSIDOQEYEJE.jpg"
+    },
+    {
+        "city": "Yekaterinburg",
+        "lat": 56.8519,
+        "lng": 60.6122,
+        "img": "LOPEVIXILALOYOKI.jpg"
+    },
+    {
+        "city": "Tyumen",
+        "lat": 57.15222,
+        "lng": 65.52722,
+        "img": "MEPUHUCELUWUQIFA.jpg"
+    },
+    {
+        "city": "Omsk",
+        "lat": 54.99244,
+        "lng": 73.36859,
+        "img": "QIFUMIWOVAFIFEVE.jpg"
+    },
+    {
+        "city": "Novosibirsk",
+        "lat": 55.0415,
+        "lng": 82.9346,
+        "img": "ROLIREDUBOLUHULO.jpg"
+    },
+    {
+        "city": "Novokuznetsk",
+        "lat": 53.7557,
+        "lng": 87.1099,
+        "img": "ZOWIPAVABAHIQOHO.jpg"
+    },
+    {
+        "city": "Krasnoyarsk",
+        "lat": 56.01839,
+        "lng": 92.86717,
+        "img": "SEKEJOGAXUCEPETE.jpg"
+    },
+    {
+        "city": "Chelyabinsk",
+        "lat": 55.15402,
+        "lng": 61.42915,
+        "img": "ZEJOFUZIPITOXIMA.jpg"
+    },
+    {
+        "city": "Barnaul",
+        "lat": 53.36056,
+        "lng": 83.76361,
+        "img": "MEZUMICAWEXIVEZI.jpg"
+    },
+    {
+        "city": "Vladivostok",
+        "lat": 43.10562,
+        "lng": 131.87353,
+        "img": "FOKOVUNOXUVIJAVA.jpg"
+    },
+    {
+        "city": "Khabarovsk",
+        "lat": 48.48271,
+        "lng": 135.08379,
+        "img": "FIGEPEMOCOLENEQE.jpg"
+    },
+    {
+        "city": "Irkutsk",
+        "lat": 52.29778,
+        "lng": 104.29639,
+        "img": "BOHATIKEWUGILIXA.jpg"
+    },
+    {
+        "city": "Kalininskiy",
+        "lat": 59.99675,
+        "lng": 30.3899,
+        "img": "NEHAQIKUGASOJIZI.jpg"
+    },
+    {
+        "city": "Kigali",
+        "lat": -1.94995,
+        "lng": 30.05885,
+        "img": "LACASAHUHUXUKORU.jpg"
+    },
+    {
+        "city": "Sultanah",
+        "lat": 24.49258,
+        "lng": 39.58572,
+        "img": "VADOMOWUZEZAMIDI.jpg"
+    },
+    {
+        "city": "Mecca",
+        "lat": 21.42664,
+        "lng": 39.82563,
+        "img": "FIFAMIJAMUVOGUZI.jpg"
+    },
+    {
+        "city": "Jeddah",
+        "lat": 21.49012,
+        "lng": 39.18624,
+        "img": "MIWEBUFUVAXUPUXU.jpg"
+    },
+    {
+        "city": "Taif",
+        "lat": 21.27028,
+        "lng": 40.41583,
+        "img": "JOKOBIPUFOJILISI.jpg"
+    },
+    {
+        "city": "Riyadh",
+        "lat": 24.68773,
+        "lng": 46.72185,
+        "img": "LIHUWUQUYAVADUNE.jpg"
+    },
+    {
+        "city": "Medina",
+        "lat": 24.46861,
+        "lng": 39.61417,
+        "img": "XEZUQODAZOWACISO.jpg"
+    },
+    {
+        "city": "Dammam",
+        "lat": 26.43442,
+        "lng": 50.10326,
+        "img": "DUPUHAFIBUJELUBI.jpg"
+    },
+    {
+        "city": "Omdurman",
+        "lat": 15.64453,
+        "lng": 32.47773,
+        "img": "ZELAZEHOTIREZASU.jpg"
+    },
+    {
+        "city": "Nyala",
+        "lat": 12.04888,
+        "lng": 24.88069,
+        "img": "CIJOBESILEYUMERE.jpg"
+    },
+    {
+        "city": "Khartoum",
+        "lat": 15.55177,
+        "lng": 32.53241,
+        "img": "VALUDILOKAQIMOBA.jpg"
+    },
+    {
+        "city": "Stockholm",
+        "lat": 59.32938,
+        "lng": 18.06871,
+        "img": "KISEQAJITEXOTEJO.jpg"
+    },
+    {
+        "city": "Gothenburg",
+        "lat": 57.70716,
+        "lng": 11.96679,
+        "img": "ZUYAHAXUNOKIDIHE.jpg"
+    },
+    {
+        "city": "Singapore",
+        "lat": 1.28967,
+        "lng": 103.85007,
+        "img": "LUYUTAJEFOMAFATO.jpg"
+    },
+    {
+        "city": "Freetown",
+        "lat": 8.48714,
+        "lng": -13.2356,
+        "img": "MECIVOBIWOSOCIJU.jpg"
+    },
+    {
+        "city": "Touba",
+        "lat": 14.85,
+        "lng": -15.88333,
+        "img": "RIBEKEXUZAYIYODI.jpg"
+    },
+    {
+        "city": "Pikine",
+        "lat": 14.76457,
+        "lng": -17.39071,
+        "img": "TIXAMOHEROCEMUFI.jpg"
+    },
+    {
+        "city": "Dakar",
+        "lat": 14.6937,
+        "lng": -17.44406,
+        "img": "GODOPUMEZADIDANU.jpg"
+    },
+    {
+        "city": "Mogadishu",
+        "lat": 2.03711,
+        "lng": 45.34375,
+        "img": "TUSUWEQEGAKULUPE.jpg"
+    },
+    {
+        "city": "San Salvador",
+        "lat": 13.68935,
+        "lng": -89.18718,
+        "img": "MEDIYAYOTOXILENE.jpg"
+    },
+    {
+        "city": "Homs",
+        "lat": 34.72682,
+        "lng": 36.72339,
+        "img": "MUQEHOCAQOFUXATA.jpg"
+    },
+    {
+        "city": "Aleppo",
+        "lat": 36.20124,
+        "lng": 37.16117,
+        "img": "ROFENAQAMEXOKEKA.jpg"
+    },
+    {
+        "city": "Damascus",
+        "lat": 33.5102,
+        "lng": 36.29128,
+        "img": "KEXELAWOVEKUNILE.jpg"
+    },
+    {
+        "city": "N'Djamena",
+        "lat": 12.10672,
+        "lng": 15.0444,
+        "img": "POWEPONUMAMUJUMU.jpg"
+    },
+    {
+        "city": "Lome",
+        "lat": 6.12874,
+        "lng": 1.22154,
+        "img": "ZAHIJOSIDEHAGAHI.jpg"
+    },
+    {
+        "city": "Bangkok",
+        "lat": 13.75398,
+        "lng": 100.50144,
+        "img": "HAPAFUMELONEZEVU.jpg"
+    },
+    {
+        "city": "Dushanbe",
+        "lat": 38.53575,
+        "lng": 68.77905,
+        "img": "ZUGIXUREXEVIQAQU.jpg"
+    },
+    {
+        "city": "Ashgabat",
+        "lat": 37.95,
+        "lng": 58.38333,
+        "img": "PEDOHAZILESOWAQU.jpg"
+    },
+    {
+        "city": "Tunis",
+        "lat": 36.81897,
+        "lng": 10.16579,
+        "img": "WAKITEZIHIKETOMI.jpg"
+    },
+    {
+        "city": "Mersin",
+        "lat": 36.81196,
+        "lng": 34.63886,
+        "img": "TAJIGIXUCUYOKINO.jpg"
+    },
+    {
+        "city": "Konya",
+        "lat": 37.87135,
+        "lng": 32.48464,
+        "img": "BEMUSECOCUCOXOWU.jpg"
+    },
+    {
+        "city": "Kayseri",
+        "lat": 38.73222,
+        "lng": 35.48528,
+        "img": "XIHULIMEBELICAQU.jpg"
+    },
+    {
+        "city": "Izmir",
+        "lat": 38.41273,
+        "lng": 27.13838,
+        "img": "YEQAYUQEQUTIMORU.jpg"
+    },
+    {
+        "city": "Gaziantep",
+        "lat": 37.05944,
+        "lng": 37.3825,
+        "img": "COTEWUHUPEBOTAHE.jpg"
+    },
+    {
+        "city": "Eskisehir",
+        "lat": 39.77667,
+        "lng": 30.52056,
+        "img": "VIDAHALONIFEXUNA.jpg"
+    },
+    {
+        "city": "Diyarbakir",
+        "lat": 37.91363,
+        "lng": 40.21721,
+        "img": "YAKIKOPECOGARASA.jpg"
+    },
+    {
+        "city": "Antalya",
+        "lat": 36.90812,
+        "lng": 30.69556,
+        "img": "QITAWIHATORULUHA.jpg"
+    },
+    {
+        "city": "Ankara",
+        "lat": 39.91987,
+        "lng": 32.85427,
+        "img": "NAMICUZUGALOSENO.jpg"
+    },
+    {
+        "city": "Adana",
+        "lat": 36.98615,
+        "lng": 35.32531,
+        "img": "BERUROFEHULALIXU.jpg"
+    },
+    {
+        "city": "Istanbul",
+        "lat": 41.01384,
+        "lng": 28.94966,
+        "img": "PAHILASESIYESIGO.jpg"
+    },
+    {
+        "city": "Bursa",
+        "lat": 40.19559,
+        "lng": 29.06013,
+        "img": "QALIYEFIGAFOFOSO.jpg"
+    },
+    {
+        "city": "Taipei",
+        "lat": 25.04776,
+        "lng": 121.53185,
+        "img": "NIHENUFERUFEFERU.jpg"
+    },
+    {
+        "city": "Tainan",
+        "lat": 22.99083,
+        "lng": 120.21333,
+        "img": "YAFATIWUJOYEVEJU.jpg"
+    },
+    {
+        "city": "Taichung",
+        "lat": 24.1469,
+        "lng": 120.6839,
+        "img": "RONIQUVAKUJABEYI.jpg"
+    },
+    {
+        "city": "Banqiao",
+        "lat": 25.01427,
+        "lng": 121.46719,
+        "img": "QURIRAHESINOGIQO.jpg"
+    },
+    {
+        "city": "Kaohsiung",
+        "lat": 22.61626,
+        "lng": 120.31333,
+        "img": "LUQUGETUREWOWALI.jpg"
+    },
+    {
+        "city": "Dar es Salaam",
+        "lat": -6.82349,
+        "lng": 39.26951,
+        "img": "PAROYUBEPUWIJUDE.jpg"
+    },
+    {
+        "city": "Zaporizhia",
+        "lat": 47.82289,
+        "lng": 35.19031,
+        "img": "MESIJAZAKOYAHUWA.jpg"
+    },
+    {
+        "city": "Odessa",
+        "lat": 46.47747,
+        "lng": 30.73262,
+        "img": "LAZOGEFUCAHUQUPE.jpg"
+    },
+    {
+        "city": "Mykolayiv",
+        "lat": 46.96591,
+        "lng": 31.9974,
+        "img": "WAXAYAZIBUJANIKA.jpg"
+    },
+    {
+        "city": "Lviv",
+        "lat": 49.83826,
+        "lng": 24.02324,
+        "img": "SALODIBUGEDIRIQI.jpg"
+    },
+    {
+        "city": "Kyiv",
+        "lat": 50.45466,
+        "lng": 30.5238,
+        "img": "MIMUMENESIYAJUBA.jpg"
+    },
+    {
+        "city": "Kryvyi Rih",
+        "lat": 47.90966,
+        "lng": 33.38044,
+        "img": "ROJASEYENEQINIQU.jpg"
+    },
+    {
+        "city": "Kharkiv",
+        "lat": 49.98081,
+        "lng": 36.25272,
+        "img": "TAZESIPEWICIZAJU.jpg"
+    },
+    {
+        "city": "Donetsk",
+        "lat": 48.023,
+        "lng": 37.80224,
+        "img": "VAFOBEMATONIKUHU.jpg"
+    },
+    {
+        "city": "Dnipro",
+        "lat": 48.4593,
+        "lng": 35.03865,
+        "img": "KODUGUZEFECEXAZU.jpg"
+    },
+    {
+        "city": "Kampala",
+        "lat": 0.31628,
+        "lng": 32.58219,
+        "img": "SEJERICIPAXORIYO.jpg"
+    },
+    {
+        "city": "Washington",
+        "lat": 38.89511,
+        "lng": -77.03637,
+        "img": "SONAYUVOXUYOZACE.jpg"
+    },
+    {
+        "city": "Jacksonville",
+        "lat": 30.33218,
+        "lng": -81.65565,
+        "img": "YAFUSOLAQUXUJODU.jpg"
+    },
+    {
+        "city": "Indianapolis",
+        "lat": 39.76838,
+        "lng": -86.15804,
+        "img": "LEHABIMAMITURIMU.jpg"
+    },
+    {
+        "city": "Baltimore",
+        "lat": 39.29038,
+        "lng": -76.61219,
+        "img": "LOTILUYEPULUTOBU.jpg"
+    },
+    {
+        "city": "Charlotte",
+        "lat": 35.22709,
+        "lng": -80.84313,
+        "img": "WELEMALICAWOROQI.jpg"
+    },
+    {
+        "city": "Columbus",
+        "lat": 39.96118,
+        "lng": -82.99879,
+        "img": "ZELAFOTECUBICUXI.jpg"
+    },
+    {
+        "city": "Oklahoma City",
+        "lat": 35.46756,
+        "lng": -97.51643,
+        "img": "XESIFEDOFEMEKAMI.jpg"
+    },
+    {
+        "city": "Philadelphia",
+        "lat": 39.95233,
+        "lng": -75.16379,
+        "img": "DAPAHULUHAJEHORA.jpg"
+    },
+    {
+        "city": "Memphis",
+        "lat": 35.14953,
+        "lng": -90.04898,
+        "img": "ZILOYOREHUSABOZO.jpg"
+    },
+    {
+        "city": "Nashville",
+        "lat": 36.16589,
+        "lng": -86.78444,
+        "img": "JIJUNAGIFUXIMIVU.jpg"
+    },
+    {
+        "city": "Austin",
+        "lat": 30.26715,
+        "lng": -97.74306,
+        "img": "TUGAWAJAFUNAJELO.jpg"
+    },
+    {
+        "city": "Dallas",
+        "lat": 32.78306,
+        "lng": -96.80667,
+        "img": "ZIZEWAQUKAZOSONA.jpg"
+    },
+    {
+        "city": "Fort Worth",
+        "lat": 32.72541,
+        "lng": -97.32085,
+        "img": "XOXIZEVEQISEXOHO.jpg"
+    },
+    {
+        "city": "Houston",
+        "lat": 29.76328,
+        "lng": -95.36327,
+        "img": "COHUGUVELADOMOTE.jpg"
+    },
+    {
+        "city": "San Antonio",
+        "lat": 29.42412,
+        "lng": -98.49363,
+        "img": "GICIMEZOBOKUWAQA.jpg"
+    },
+    {
+        "city": "Chicago",
+        "lat": 41.85003,
+        "lng": -87.65005,
+        "img": "ZUBAGIWEMEHUDAHI.jpg"
+    },
+    {
+        "city": "Boston",
+        "lat": 42.35843,
+        "lng": -71.05977,
+        "img": "SIMEYOYEGEFAPOZE.jpg"
+    },
+    {
+        "city": "Detroit",
+        "lat": 42.33143,
+        "lng": -83.04575,
+        "img": "DIFAVABOBULIGADA.jpg"
+    },
+    {
+        "city": "New York",
+        "lat": 40.71427,
+        "lng": -74.00597,
+        "img": "QAJUFEZIJOREDEXE.jpg"
+    },
+    {
+        "city": "Milwaukee",
+        "lat": 43.0389,
+        "lng": -87.90647,
+        "img": "ZICELIFEBUHAWEGE.jpg"
+    },
+    {
+        "city": "Phoenix",
+        "lat": 33.44838,
+        "lng": -112.07404,
+        "img": "LEJETODICULUXUSA.jpg"
+    },
+    {
+        "city": "Tucson",
+        "lat": 32.22174,
+        "lng": -110.92648,
+        "img": "NORAFATOREVUTUVU.jpg"
+    },
+    {
+        "city": "Fresno",
+        "lat": 36.74773,
+        "lng": -119.77237,
+        "img": "NOVABAROTABUZERA.jpg"
+    },
+    {
+        "city": "Los Angeles",
+        "lat": 34.05223,
+        "lng": -118.24368,
+        "img": "DINAJEVILUHUGUGU.jpg"
+    },
+    {
+        "city": "San Diego",
+        "lat": 32.71571,
+        "lng": -117.16472,
+        "img": "MUZOLUMABAZICEJO.jpg"
+    },
+    {
+        "city": "San Francisco",
+        "lat": 37.77493,
+        "lng": -122.41942,
+        "img": "QIHUJOMEHUJATUPO.jpg"
+    },
+    {
+        "city": "San Jose",
+        "lat": 37.33939,
+        "lng": -121.89496,
+        "img": "BOWUKEKEGEYEYEME.jpg"
+    },
+    {
+        "city": "Denver",
+        "lat": 39.73915,
+        "lng": -104.9847,
+        "img": "FAVEGEJAYEJAGINI.jpg"
+    },
+    {
+        "city": "Albuquerque",
+        "lat": 35.08449,
+        "lng": -106.65114,
+        "img": "HEVIKEHUGOLELUNE.jpg"
+    },
+    {
+        "city": "Las Vegas",
+        "lat": 36.17497,
+        "lng": -115.13722,
+        "img": "MALUROTOWEXISEKU.jpg"
+    },
+    {
+        "city": "El Paso",
+        "lat": 31.75872,
+        "lng": -106.48693,
+        "img": "JASIHIHEKALUDADO.jpg"
+    },
+    {
+        "city": "Portland",
+        "lat": 45.52345,
+        "lng": -122.67621,
+        "img": "DOYEQUCEWUYUXAPU.jpg"
+    },
+    {
+        "city": "Seattle",
+        "lat": 47.60621,
+        "lng": -122.33207,
+        "img": "PIVANIGOHIQAYUPI.jpg"
+    },
+    {
+        "city": "Montevideo",
+        "lat": -34.90328,
+        "lng": -56.18816,
+        "img": "JARULEDOCEWOWAHI.jpg"
+    },
+    {
+        "city": "Tashkent",
+        "lat": 41.26465,
+        "lng": 69.21627,
+        "img": "VEFIWAVOKUPEROKI.jpg"
+    },
+    {
+        "city": "Valencia",
+        "lat": 10.16202,
+        "lng": -68.00765,
+        "img": "VUXUZIPECOSUVIFA.jpg"
+    },
+    {
+        "city": "Maracay",
+        "lat": 10.23535,
+        "lng": -67.59113,
+        "img": "DEMOGUMACIRONAQU.jpg"
+    },
+    {
+        "city": "Maracaibo",
+        "lat": 10.66663,
+        "lng": -71.61245,
+        "img": "BUJIZIJODEHUVEJO.jpg"
+    },
+    {
+        "city": "Ciudad Guayana",
+        "lat": 8.35122,
+        "lng": -62.64102,
+        "img": "KIFURIFUPESUVIJI.jpg"
+    },
+    {
+        "city": "Caracas",
+        "lat": 10.48801,
+        "lng": -66.87919,
+        "img": "ZUNABIHUHOSUPARE.jpg"
+    },
+    {
+        "city": "Barquisimeto",
+        "lat": 10.0647,
+        "lng": -69.35703,
+        "img": "HAJIVIKIQUWIXULA.jpg"
+    },
+    {
+        "city": "Ho Chi Minh City",
+        "lat": 10.82302,
+        "lng": 106.62965,
+        "img": "GOHEBOYAPUNUTAQO.jpg"
+    },
+    {
+        "city": "Hanoi",
+        "lat": 21.0245,
+        "lng": 105.84117,
+        "img": "DUMAYIDAMEGADIZI.jpg"
+    },
+    {
+        "city": "Haiphong",
+        "lat": 20.86481,
+        "lng": 106.68345,
+        "img": "FIHIZUTAYEPOHUSE.jpg"
+    },
+    {
+        "city": "Da Nang",
+        "lat": 16.06778,
+        "lng": 108.22083,
+        "img": "HEJUTIBUWIXOHUZE.jpg"
+    },
+    {
+        "city": "Pristina",
+        "lat": 42.67272,
+        "lng": 21.16688,
+        "img": "BOSERIDUYUCAGEDE.jpg"
+    },
+    {
+        "city": "Taizz",
+        "lat": 13.57952,
+        "lng": 44.02091,
+        "img": "POBILIHIKEBOVAHI.jpg"
+    },
+    {
+        "city": "Sana'a",
+        "lat": 15.35472,
+        "lng": 44.20667,
+        "img": "VIFEJUNOFEVERELU.jpg"
+    },
+    {
+        "city": "Al Hudaydah",
+        "lat": 14.79781,
+        "lng": 42.95452,
+        "img": "YUPODEBUQOBIWUSA.jpg"
+    },
+    {
+        "city": "Aden",
+        "lat": 12.77944,
+        "lng": 45.03667,
+        "img": "YUJAKUGAKOCIMEVE.jpg"
+    },
+    {
+        "city": "Tembisa",
+        "lat": -25.99636,
+        "lng": 28.2268,
+        "img": "BEWIQIFUVIHUWAHE.jpg"
+    },
+    {
+        "city": "Soweto",
+        "lat": -26.26781,
+        "lng": 27.85849,
+        "img": "SUCIBEMUGOWELOKO.jpg"
+    },
+    {
+        "city": "Pretoria",
+        "lat": -25.74486,
+        "lng": 28.18783,
+        "img": "ZAMAWETOTUFAYIQA.jpg"
+    },
+    {
+        "city": "Port Elizabeth",
+        "lat": -33.96109,
+        "lng": 25.61494,
+        "img": "KAZUTIYESETORAPU.jpg"
+    },
+    {
+        "city": "Pietermaritzburg",
+        "lat": -29.61679,
+        "lng": 30.39278,
+        "img": "BOMIDOTUWUQAFULI.jpg"
+    },
+    {
+        "city": "Johannesburg",
+        "lat": -26.20227,
+        "lng": 28.04363,
+        "img": "QAWIYUJUHIMAKUXU.jpg"
+    },
+    {
+        "city": "Durban",
+        "lat": -29.8579,
+        "lng": 31.0292,
+        "img": "DURAXOLOQOTUHUZE.jpg"
+    },
+    {
+        "city": "Benoni",
+        "lat": -26.18848,
+        "lng": 28.32078,
+        "img": "REREFOTORUSOCOCE.jpg"
+    },
+    {
+        "city": "Cape Town",
+        "lat": -33.92584,
+        "lng": 18.42322,
+        "img": "MEVAJARABUVUYETO.jpg"
+    },
+    {
+        "city": "Lusaka",
+        "lat": -15.40669,
+        "lng": 28.28713,
+        "img": "DECUMUHUMUSOLIMU.jpg"
+    },
+    {
+        "city": "Harare",
+        "lat": -17.82772,
+        "lng": 31.05337,
+        "img": "KUYETUFAYOCIGERE.jpg"
+    },
+    {
+        "city": "Bulawayo",
+        "lat": -20.15,
+        "lng": 28.58333,
+        "img": "FAWIGEFIGUBOHIHA.jpg"
+    }
+]

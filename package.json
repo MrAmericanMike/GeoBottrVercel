@@ -1,0 +1,15 @@
+{
+	"name": "geobottr",
+	"version": "0.0.1",
+	"description": "",
+	"author": "MrAmericanMike",
+	"main": "src/main.js",
+	"type": "module",
+	"scripts": {
+		"start": "node src/main.js"
+	},
+	"license": "UNLICENSED",
+	"dependencies": {
+		"staticmaps": "1.9.1"
+	}
+}
